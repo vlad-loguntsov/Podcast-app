@@ -26,5 +26,31 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "/Podcast-app/screenshots/home.webp",
+      "sizes": "780x1688",
+      "type": "image/webp",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/Podcast-app/screenshots/player.webp",
+      "sizes": "780x1688",
+      "type": "image/webp",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/Podcast-app/screenshots/team.webp",
+      "sizes": "780x1688",
+      "type": "image/webp",
+      "form_factor": "narrow"
+    },
+    {
+      "src": "/Podcast-app/screenshots/computer.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide"
+    }
   ]
 }
