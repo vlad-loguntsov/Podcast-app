@@ -17,7 +17,7 @@ const meta = {
   decorators: [withScreen, withAppFrame],
   args: {
     appName: "Podcast App",
-    artwork: "/brand/welcome.jpg",
+    artwork: "/brand/welcome.webp",
     stageRef: (stage) => (stage ? playLaunch(stage, false) : undefined),
   },
 } satisfies Meta<typeof LaunchStage>;

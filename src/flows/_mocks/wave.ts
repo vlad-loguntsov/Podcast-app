@@ -83,7 +83,7 @@ export const savedTuning: WaveTuning = {
 /** No follows yet: nothing tuned. */
 const curatedTuning: WaveTuning = { off: [], mix: "balanced", length: "any" };
 
-export const waveCover = "/brand/wave-card.jpg";
+export const waveCover = "/brand/wave-card.webp";
 
 export const waveSource: WaveSource = {
   cover: waveCover,

@@ -22,7 +22,7 @@ The app's opening. While the app loads, everyone who opens it sees a short sound
 ## Behaviour for developers
 
 - The app opens here (`/`), whoever the user is (PO 2026-12-04). Home is `/home`. At integration, a signed-in fan goes from here to Home instead of Welcome.
-- Plays for at least 3.2 seconds and, while it plays, loads the app's pictures and fonts so nothing jumps later (PO 2026-12-04). If they need longer, the mark pulses, up to 9 seconds. Then it goes to Welcome and replaces itself, so Back never returns here. A tap skips ahead.
+- Plays for at least 3.2 seconds and, while it plays, loads the fonts and the pictures of the first screens (Welcome, onboarding, the top of Home) so nothing jumps later (PO 2026-12-04). The other pictures load in the background. If they need longer, the mark pulses, up to 9 seconds. Then it goes to Welcome and replaces itself, so Back never returns here. A tap skips ahead.
 - The mark and the name fly from the centre to the Welcome header (view transition). A browser without view transitions changes the screen at once.
 - With reduced motion, only the finished mark and name show for 1.2 seconds.
 

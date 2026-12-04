@@ -10,7 +10,7 @@ import { useLaunchScreenData } from "./useLaunchScreenData";
  */
 export default function LaunchScreen() {
   const data = useLaunchScreenData();
-  const { stageRef } = useLaunchScreen(data.pictures);
+  const { stageRef } = useLaunchScreen(data.pictures, data.laterPictures);
   return (
     <AuthFrame>
       <LaunchStage

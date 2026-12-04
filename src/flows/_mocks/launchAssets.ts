@@ -1,6 +1,5 @@
 // Every picture the prototype shows, found in the mock data itself, so the
-// launch screen can load them all and nothing pops in later.
-// The first screens come first: Welcome, the crests of onboarding, Home.
+// launch screen can load them and nothing pops in later.
 
 import * as catalog from "./catalog";
 import { homeMocks } from "./home";
@@ -17,9 +16,16 @@ function collect(value: unknown, found: Set<string>, seen: Set<object>) {
   }
 }
 
-const found = new Set(["/brand/welcome.jpg"]);
+const found = new Set(["/brand/welcome.webp"]);
 const seen = new Set<object>();
-for (const source of [onboardingMocks.default, homeMocks.default, catalog])
+const { deck, tags, shorts } = homeMocks.default;
+for (const source of [onboardingMocks.default, deck, tags, shorts])
   collect(source, found, seen);
 
+/** Welcome, onboarding and the top of Home: the launch screen waits for these. */
 export const launchPictures = [...found];
+
+for (const source of [homeMocks.default, catalog]) collect(source, found, seen);
+
+/** Every other picture: they load in the background after launch. */
+export const laterPictures = [...found].slice(launchPictures.length);

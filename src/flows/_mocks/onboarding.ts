@@ -217,7 +217,7 @@ const waveCard: DeckMediaCardData = {
   id: "wave",
   role: "wave",
   title: "Your teams today",
-  cover: "/brand/wave-card.jpg",
+  cover: "/brand/wave-card.webp",
   tags: [
     { kind: "topic", label: "Wave", icon: WaveformIcon },
     { kind: "new", label: "4 new" },

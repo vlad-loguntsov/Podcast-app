@@ -6,7 +6,7 @@
 const SAMPLE_EMAIL = "alex.rivera@example.com";
 
 const APP_NAME = "Podcast App";
-const STADIUM = "/brand/welcome.jpg";
+const STADIUM = "/brand/welcome.webp";
 
 // Launch ──────────────────────────────────────────────────────────────────
 

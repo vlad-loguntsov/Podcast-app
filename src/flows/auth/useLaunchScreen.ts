@@ -10,12 +10,12 @@ import {
 import { preloadPictures } from "./launchPreload";
 
 /**
- * Plays the launch animation while the app's pictures load, then moves on to
+ * Plays the launch animation while the first screens' pictures load, then moves on to
  * Welcome, where the mark and the name fly to their place in the header (a
  * view transition). It waits for the pictures, but not longer than
- * LAUNCH_LIMIT_MS. A tap skips ahead. Launch replaces itself, so Back never returns to it.
+ * LAUNCH_LIMIT_MS; the rest load in the background. A tap skips ahead. Launch replaces itself, so Back never returns to it.
  */
-export function useLaunchScreen(pictures: string[]) {
+export function useLaunchScreen(pictures: string[], later: string[]) {
   useDarkFirst();
   const navigate = useNavigate();
   const stageRef = useRef<HTMLDivElement>(null);
@@ -38,7 +38,9 @@ export function useLaunchScreen(pictures: string[]) {
       );
     });
     timers.push(window.setTimeout(leave, LAUNCH_LIMIT_MS));
-    void Promise.all([played, preloadPictures(pictures)]).then(leave);
+    const ready = preloadPictures(pictures);
+    void ready.then(() => preloadPictures(later));
+    void Promise.all([played, ready]).then(leave);
     window.addEventListener("pointerup", leave);
     return () => {
       left = true;
@@ -46,7 +48,7 @@ export function useLaunchScreen(pictures: string[]) {
       window.removeEventListener("pointerup", leave);
       cancel();
     };
-  }, [navigate, pictures]);
+  }, [navigate, pictures, later]);
 
   return { stageRef };
 }
