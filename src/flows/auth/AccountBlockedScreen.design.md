@@ -1,6 +1,6 @@
 # AccountBlockedScreen
 
-Status: draft
+Status: approved 2026-12-04 · b78d48b16250
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** AccountBlockedScreen (`src/flows/auth/AccountBlockedScreen.tsx`)

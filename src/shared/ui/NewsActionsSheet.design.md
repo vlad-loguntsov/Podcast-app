@@ -1,6 +1,6 @@
 # NewsActionsSheet
 
-Status: approved 2026-12-03 · 7fb927445d52
+Status: approved 2026-12-04 · 7d77591b8480
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** NewsActionsSheet (`src/shared/ui/NewsActionsSheet.tsx`)
@@ -29,9 +29,9 @@ The actions for one news story (PO 2026-12-03: "news has no ⋯"), opened from �
 - Swipe down, tapping outside or Escape: closes.
 
 ## Why this shape
-- Go to and Share first, together, as on every other sheet (Episode actions, Follow actions, Shorts): the same pair in the same place means the fan never reads the sheet twice. The arrow is the one Go to icon (PO 2026-12-03).
+- Go to and Share together on one card, as in Episode actions and Follow actions: the same pair in the same place means the fan never reads the sheet twice. The arrow is the one Go to icon (PO 2026-12-03).
 - Not interested on its own card, not in the destructive colour: it changes the feed rather than going somewhere, but it removes nothing of the fan's and Undo makes it cheap, the same as the Shorts sheet.
-- The 16:9 thumbnail instead of a square crop: a news picture is a wide photo, and the shape tells the fan "this is a story" next to the square episode covers of the Episode actions sheet. Generated covers drop the category pill and the big glyph at this size: they would be unreadable; the team wash and crest carry the identity.
+- The 16:9 thumbnail instead of a square crop: a news picture is a wide photo, and the shape tells the fan "this is a story" next to the square episode covers of the Episode actions sheet. Generated covers drop the big glyph at this size: it would be unreadable; the team wash and crest carry the identity.
 - Go to <team> names the team ("Go to Hawks"), like the Shorts sheet's "Go to <source>": a story has exactly one team, so the name is clearer than "Go to team".
 - No other actions: "Read story" repeats the card's own tap, and queue or Follow actions belong to episodes and teams, not to stories.
 - Built on the one sheet base (D22): handle, 28px top corners, popover fill, left-aligned header with context media, 32px icon tiles on soft-fill 17px cards, no footer.

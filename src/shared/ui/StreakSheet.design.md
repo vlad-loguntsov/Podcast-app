@@ -1,6 +1,6 @@
 # StreakSheet
 
-Status: approved 2026-12-03 · 92d0e4880c70
+Status: approved 2026-12-04 · b3c51ed990b6
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** StreakSheet (`src/shared/ui/StreakSheet.tsx`)
@@ -43,7 +43,7 @@ Public research on streak design agrees on a few things, and the sheet takes the
 - **Best streak.** After a break the fan keeps their record, so a reset does not erase what they did. This is the "recovery-first" advice: a broken streak shows an invitation to start again, in grey, not red.
 - **Orange flame.** The only warm colour on dark Home. It comes from the chart palette (chart-4) so the theme still owns it.
 
-- Text emphasis (D5 levels, T-033): the streak count is the focus; today's episode title is content (88%), labels and days lower.
+- Text emphasis (D25 levels, T-033): the streak count is the focus; today's episode title is content (88%), labels and days lower.
 - The rest day as a shield (T-039, PO): the research's recovery mechanic, shown where the fan looks for missed days. A shield reads as "protected", not as a failure, and its line under the milestone answers "can I skip today?" before the fan has to ask. Orange while it is left, grey once used, so it is a resource, not a warning.
 - T-038: today's episode floated loose above the button. It now sits on a soft-fill card like the week and the milestone, as a typical row (D27: row title, meta line at the meta level), so the button clearly plays that episode.
 - T-043 (PO 2026-12-03): where the scrolling body meets the fixed header, content now fades out softly instead of being cut by a hard edge, with no line. It is a mask on the body (the shared `sheet-scroll-fade` edge of every scrolling sheet body), on the same eased curve as the app's other fades, so nothing is painted over the header art or the popover fill that could show as a seam. The top fade appears only once content is under the header, and the bottom fade above the footer goes away when the last row is reached, so the first and last rows are fully visible at the ends of the scroll.

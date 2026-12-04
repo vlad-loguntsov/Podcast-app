@@ -29,7 +29,7 @@ Read the Terms of Service or the Privacy Policy before having an account (E1-5, 
 
 - A plain reading page with a large title and short sections: legal text should be easy to scan on a phone.
 - Same document, date and layout as the Sign up sheets and the Settings pages: the text a fan agreed to is the text they find later. Only the frame differs (signed-out top bar here, Settings header there).
-- Text emphasis (D5 levels, T-033): the document title is the focus; section headings are content (88%), body text as before.
+- Text emphasis (D25 levels, T-033): the document title is the focus; section headings are content (88%), body text as before.
 
 ## Dropped alternatives
 

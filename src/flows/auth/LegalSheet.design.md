@@ -1,6 +1,6 @@
 # LegalSheet
 
-Status: approved 2026-12-03 · 6f340b4faf76
+Status: approved 2026-12-04 · 63ee3e51999d
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** LegalSheet (`src/flows/auth/LegalSheet.tsx`)
@@ -29,7 +29,7 @@ Shows the Terms or the Privacy Policy over the sign-up form (E1-5, E1-6) so the 
 - A tall bottom sheet keeps the form in place underneath; reading and closing is one gesture.
 - Opens at full height (the base maximum, below the status bar) because it is reading, not a choice. Done is the white primary pill: the only thing left to do after reading. A document icon tile heads it, like the other sheets (T-030).
 - T-038: the text was cut by a hard edge at Done. It now fades out under the footer, the shared scroll footer used by Tune your wave and the team About sheet too.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
 - T-043 (PO 2026-12-03): where the scrolling body meets the fixed header, content now fades out softly instead of being cut by a hard edge, with no line. It is a mask on the body (the shared `sheet-scroll-fade` edge of every scrolling sheet body), on the same eased curve as the app's other fades, so nothing is painted over the header art or the popover fill that could show as a seam. The top fade appears only once content is under the header, and the bottom fade above the footer goes away when the last row is reached, so the first and last rows are fully visible at the ends of the scroll.
 
 ## Dropped alternatives

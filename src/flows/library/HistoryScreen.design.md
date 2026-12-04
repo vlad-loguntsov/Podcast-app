@@ -1,6 +1,6 @@
 # HistoryScreen
 
-Status: approved 2026-12-03 · 537751f8502d
+Status: approved 2026-12-04 · 5b33363aea65
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** HistoryScreen (`src/flows/library/HistoryScreen.tsx`)
@@ -32,7 +32,7 @@ Played episodes (E3-5, E3-7), reached from the "History" pinned row in Library, 
 - Day groups are how people remember listening ("this morning", "earlier this week"), and they keep a long list scannable.
 - Clear sits in the header, as in the wireframe, because it acts on the whole page; it asks first because it can't be undone.
 - Same episode row as everywhere (PD-21).
-- Text emphasis (D5 levels, T-033): the page title is the focus; day groups stay utility (72%), episode titles content (88%), meta lines meta (48%).
+- Text emphasis (D25 levels, T-033): the page title is the focus; day groups stay utility (72%), episode titles content (88%), meta lines meta (48%).
 
 ## Dropped alternatives
 

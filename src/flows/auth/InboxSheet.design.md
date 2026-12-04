@@ -1,6 +1,6 @@
 # InboxSheet
 
-Status: approved 2026-12-03 · 52d83c5c05b4
+Status: approved 2026-12-04 · 9ef7b0a8ac90
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** InboxSheet (`src/flows/auth/InboxSheet.tsx`)
@@ -32,7 +32,7 @@ A simulated email app (PD-28) so the links in the verification and password rese
 - Looks like an inbox list (sender, time at the right end, subject, preview), so it is obvious what it stands for. The two emails make both outcomes reachable without the DevBar.
 - The emails sit on one soft-fill card with an envelope tile each, and the header has an inbox icon tile: the same list shape as every other sheet (T-030).
 - T-038: the header said "Simulated email app. Tap an email to open its link.", prototype talk inside the product. It now shows the address, the way a mail app does, and the unread dot points at the email to tap. Subject and preview follow the typical row (D27): row title, then meta-level text.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
 
 ## Dropped alternatives
 

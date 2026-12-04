@@ -15,20 +15,27 @@ import { EntityThumb } from "@/shared/ui/EntityThumb";
 export function TeamFeed({ chips, today, earlier }: TeamFeedProps) {
   return (
     <section aria-label="Team feed">
-      <div className="sticky top-[calc(var(--devbar-height)+var(--safe-top)+3.5rem)] z-20 -mx-4 flex gap-1.5 overflow-x-auto bg-background px-4 py-2 no-scrollbar">
-        {chips.map((chip) => (
-          <Toggle
-            key={chip.name}
-            variant="chip"
-            pressed={chip.active}
-            onClick={chip.onSelect}
-          >
-            {chip.icon && (
-              <EntityThumb kind="topic" icon={chip.icon} size="chip" />
-            )}
-            {chip.name}
-          </Toggle>
-        ))}
+      <div className="sticky top-[calc(var(--devbar-height)+var(--safe-top)+3.5rem)] isolate z-20 -mx-4">
+        {/* One eased tint from the top bar to just under the tags (D19). */}
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 -top-6 -bottom-4 -z-10 edge-fade [--edge-fade-max:98%] [--edge-fade-size:32px]"
+        />
+        <div className="flex gap-1.5 overflow-x-auto px-4 py-2 no-scrollbar">
+          {chips.map((chip) => (
+            <Toggle
+              key={chip.name}
+              variant="chip"
+              pressed={chip.active}
+              onClick={chip.onSelect}
+            >
+              {chip.icon && (
+                <EntityThumb kind="topic" icon={chip.icon} size="chip" />
+              )}
+              {chip.name}
+            </Toggle>
+          ))}
+        </div>
       </div>
 
       {today.length > 0 && (

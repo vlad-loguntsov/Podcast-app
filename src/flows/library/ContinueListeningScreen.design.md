@@ -1,6 +1,6 @@
 # ContinueListeningScreen
 
-Status: approved 2026-12-03 · a699a4f6e775
+Status: approved 2026-12-04 · cc1cc8ceb0e3
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ContinueListeningScreen (`src/flows/library/ContinueListeningScreen.tsx`)
@@ -23,7 +23,7 @@ The full list of episodes the fan has started but not finished (E3-5), reached f
 
 - Back: returns to where the user came from; with no history, goes to `/library`.
 - Rows: shared EpisodeRow, most recently played first, with the listening progress bar and the time left ("16 min left") at the right end of the meta line.
-- Play: resumes the episode in the mini-player at its progress (simulated). Row tap → `/episodes/:id`. ⋯ → shared Episode actions sheet (Resume · Play next · Add to queue or Remove from queue · Go to show · Share · Remove from Continue listening). Remove from Continue listening takes the row out; toast "Removed from Continue listening" with Undo brings it back. The list shows its empty state once the last row is removed.
+- Play: resumes the episode in the mini-player at its progress (simulated). Row tap → `/episodes/:id`. ⋯ → shared Episode actions sheet (Resume · Play next · Add to queue · Go to show · Share · Remove from queue · Remove from Continue listening; a queued episode has Remove from queue and no Add to queue). Remove from Continue listening takes the row out; toast "Removed from Continue listening" with Undo brings it back. The list shows its empty state once the last row is removed.
 - An episode finished elsewhere leaves this list (dev).
 - States: default; empty ("Nothing in progress" + one line, text only).
 
@@ -32,7 +32,7 @@ The full list of episodes the fan has started but not finished (E3-5), reached f
 - The same episode row as every feed (PD-21), so progress and time left look identical everywhere; only the right-end value changes from duration to time left.
 - A separate page, not an inline shelf in Library (SITEMAP Q4): Library stays short and the full list has room.
 - Empty state is text only: the fan can't add to this list, they just start an episode (PD-27).
-- Text emphasis (D5 levels, T-033): the page title is the focus; episode titles are content (88%) through RowTitle's default, meta and time left are meta (48%).
+- Text emphasis (D25 levels, T-033): the page title is the focus; episode titles are content (88%) through RowTitle's default, meta and time left are meta (48%).
 
 ## Dropped alternatives
 

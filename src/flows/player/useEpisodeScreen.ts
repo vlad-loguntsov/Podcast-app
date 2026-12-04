@@ -75,6 +75,7 @@ export function useEpisodeScreen(data: EpisodePageData) {
         title: episode.title,
         showName: episode.showName,
         showId: episode.show.id,
+        artwork: episode.artwork,
         progress: episode.row.progress,
         queued: episode.row.queued,
       });
@@ -88,13 +89,15 @@ export function useEpisodeScreen(data: EpisodePageData) {
       title: row.title,
       showName: row.showName,
       showId,
+      // More episodes are of the same show, so they share its cover.
+      artwork: episode?.artwork,
       progress: row.progress,
       queued: row.queued,
     });
   const toRow = (row: EpisodeRowData) => {
     const current = row.id === data.nowPlayingId;
     return {
-      ...row,
+      ...actions.currentRow(row),
       playing: current && miniPlaying,
       longPress: longPressHandlers(() => openRowActions(row)),
       onPlay: () => (current ? toggleMini() : playById(row.id, row.title)),
@@ -102,16 +105,20 @@ export function useEpisodeScreen(data: EpisodePageData) {
     };
   };
 
+  const progress = episode
+    ? (actions.currentRow(episode.row).progress ?? 0)
+    : 0;
+
   return {
     status,
     episode,
     isVideo: Boolean(episode?.poster),
     accentClassName,
-    started: (episode?.row.progress ?? 0) > 0,
+    started: progress > 0,
     /** Resume once started (Terms), Play otherwise. */
-    playLabel: (episode?.row.progress ?? 0) > 0 ? "Resume" : "Play",
-    progress: episode?.row.progress ?? 0,
-    timeLabel: episode?.row.progress ? episode.row.time : "",
+    playLabel: progress > 0 ? "Resume" : "Play",
+    progress,
+    timeLabel: episode && progress > 0 ? episode.row.time : "",
     summary: episode?.notes[0] ?? "",
     moreNotes: episode?.notes.slice(1) ?? [],
     moreEpisodes: (episode?.moreEpisodes ?? []).map(toRow),

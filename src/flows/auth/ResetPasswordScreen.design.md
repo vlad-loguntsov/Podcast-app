@@ -1,6 +1,6 @@
 # ResetPasswordScreen
 
-Status: approved 2026-12-03 · 18c37a40ca3f
+Status: approved 2026-12-04 · de61a624f82b
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ResetPasswordScreen (`src/flows/auth/ResetPasswordScreen.tsx`)

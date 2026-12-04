@@ -24,6 +24,7 @@ export function useLibrarySearch(
 ) {
   const fresh = { key: data.key, open: false, query: "" };
   const [state, setState] = useState(fresh);
+  const [focused, setFocused] = useState(false);
   const current = state.key === data.key ? state : fresh;
   const episodes = useEpisodeActions(
     [...data.continueEpisodes, ...data.historyEpisodes],
@@ -50,13 +51,20 @@ export function useLibrarySearch(
 
   return {
     open: current.open,
+    /** The field has focus: the tab bar and mini-player are hidden (D6). */
+    focused: current.open && focused,
+    onFocus: () => setFocused(true),
+    onBlur: () => setFocused(false),
     query: current.query,
     /** Text typed: the page shows results instead of the library. */
     active: current.open && query.length > 0,
     results,
     noResults: total === 0,
     noResultsTitle: `No results for “${current.query.trim()}” in your library`,
-    onOpen: () => setState({ ...current, open: true }),
+    onOpen: () => {
+      setFocused(true);
+      setState({ ...current, open: true });
+    },
     onCancel: () => setState({ ...current, open: false, query: "" }),
     onChange: (event: ChangeEvent<HTMLInputElement>) => {
       // Results start at the top of the page, not where the library was scrolled to.

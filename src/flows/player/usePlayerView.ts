@@ -110,6 +110,7 @@ export function usePlayerView(data: PlayerData) {
       title: episode.title,
       showName: episode.showName,
       showId: episode.show.id,
+      artwork: episode.artwork,
       progress: episode.id === current?.id ? 0 : episode.startProgress,
       queued: playback.isUpcoming(episode.id),
     });

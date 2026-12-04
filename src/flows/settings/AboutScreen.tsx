@@ -1,9 +1,4 @@
-import {
-  FileTextIcon,
-  ShieldCheckIcon,
-  TagIcon,
-  WaveformIcon,
-} from "@phosphor-icons/react";
+import { FileTextIcon, ShieldCheckIcon, TagIcon } from "@phosphor-icons/react";
 import { AppScreen } from "@/shared/ui/AppScreen";
 import { MiniPlayer } from "@/shared/ui/MiniPlayer";
 import { ScreenHeader } from "@/shared/ui/ScreenHeader";
@@ -31,9 +26,11 @@ export default function AboutScreen() {
       <ScreenHeader title="About" onBack={ui.goBack} sticky />
       <div className="flex flex-col gap-6 px-4 pt-4">
         <div className="flex flex-col items-center gap-3 text-center">
-          <span className="grid size-20 place-items-center rounded-xl bg-primary text-primary-foreground">
-            <WaveformIcon weight="fill" className="size-10" />
-          </span>
+          <img
+            src="/brand/app-icon-192.png"
+            alt=""
+            className="size-20 rounded-xl ring-1 ring-hairline"
+          />
           <div className="flex flex-col gap-1">
             <Heading level={2} as="h2">
               {data.appName}

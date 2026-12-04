@@ -1,6 +1,6 @@
 # AboutScreen
 
-Status: approved 2026-12-03 · c1e6c1ca2305
+Status: approved 2026-12-04 · 118b99bce815
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** AboutScreen (`src/flows/settings/AboutScreen.tsx`)
@@ -27,7 +27,7 @@ About (E5-3): app name, version and credits, for fans and for support conversati
 
 ## Why this shape
 - The standard About page: identity on top, facts in a grouped list, small print at the end. The legal rows repeat here because About is where many people look for them.
-- Text emphasis (D5 levels, T-033): the app name is the focus; the link rows are utility (72%), values meta (48%), as in Settings.
+- Text emphasis (D25 levels, T-033): the app name is the focus; the link rows are utility (72%), values meta (48%), as in Settings.
 
 ## Dropped alternatives
 - An open-source licences list: dev can add a row later.

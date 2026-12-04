@@ -3,6 +3,7 @@ import {
   HeadphonesIcon,
   ArrowRightIcon,
   MinusCircleIcon,
+  PauseIcon,
   PlayIcon,
   RowsPlusBottomIcon,
   RowsPlusTopIcon,
@@ -33,7 +34,7 @@ import {
 
 /**
  * Episode actions (E3-7), opened from ⋯ on any episode row. Header: cover,
- * title, show. Groups: playback (Play or Resume · Play next · Add to queue),
+ * title, show. Groups: playback (Play, Resume or Pause · Play next · Add to queue),
  * then places (Go to show · Share), then removals in the destructive colour
  * (Remove from queue · Remove from Continue listening). Every action closes
  * the sheet.
@@ -46,6 +47,7 @@ export function EpisodeActionsSheet({
   artwork,
   started = false,
   queued = false,
+  playing = false,
   onPlay,
   onPlayNext,
   onAddToQueue,
@@ -84,9 +86,13 @@ export function EpisodeActionsSheet({
                 className={sheetRowClass}
               >
                 <span aria-hidden className={sheetRowTileClass}>
-                  <PlayIcon weight="fill" />
+                  {playing ? (
+                    <PauseIcon weight="fill" />
+                  ) : (
+                    <PlayIcon weight="fill" />
+                  )}
                 </span>
-                {started ? "Resume" : "Play"}
+                {playing ? "Pause" : started ? "Resume" : "Play"}
               </Button>
             </DrawerClose>
             <DrawerClose asChild>

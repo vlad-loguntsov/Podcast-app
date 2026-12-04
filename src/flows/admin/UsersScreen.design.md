@@ -1,6 +1,6 @@
 # UsersScreen
 
-Status: draft
+Status: approved 2026-12-04 · 9a0f5330805e
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** UsersScreen (`src/flows/admin/UsersScreen.tsx`)

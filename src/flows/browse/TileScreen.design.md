@@ -1,6 +1,6 @@
 # TileScreen
 
-Status: approved 2026-12-03 · b4ff0918fc52
+Status: approved 2026-12-04 · 348b16503060
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** TileScreen (`src/flows/browse/TileScreen.tsx`)
@@ -24,7 +24,7 @@ The page behind a Browse tile (E3-10): one league, city or category. A fan opens
 - Back returns to where the fan came from; with no history, to `/browse`.
 - League: Shows (shows of the league and of its teams) then Teams. City: Teams across leagues first, then Local shows (shows of those teams). Category: Shows of that category, then Latest episodes.
 - Show and team rows open their page. Follow (+) at the right end: follow shows the toast "Followed <name>"; ✓ Following opens the Unfollow sheet, then the toast "Unfollowed <name>". Same rules as the content pages (PD-21).
-- Latest episodes (category pages): the shared episode row; Play swaps the mini-player, ⋯ opens the Episode actions sheet (Play · Play next · Add to queue · Go to show).
+- Latest episodes (category pages): the shared episode row; Play swaps the mini-player, ⋯ opens the shared Episode actions sheet (see EpisodeActionsSheet).
 - Empty sections are hidden.
 - League pages group teams by division once divisions exist in the data (PO decision 2026-12-03): a heading per division over its team rows, in the league's own division order. The catalog has no divisions yet, so today the Teams section is one list; Dev: group when the league data carries divisions.
 - States: default, loading (skeletons), error (text + Retry). An unknown id shows "Couldn't find this league / city / category" with Retry and Back.
@@ -34,8 +34,8 @@ The page behind a Browse tile (E3-10): one league, city or category. A fan opens
 - The genre-page pattern of music apps (PD-23): the colour carries over from the tile, so the page feels like the tile opened up.
 - One template keeps leagues, cities and categories predictable; only the order of blocks changes with what the fan came for (a city is about its teams, a league and a category about their shows).
 - Follow sits on every row here (unlike search) because this page exists to pick what to follow from a group (PD-23).
-- Teams are rows with their city or league, not a logo grid: most clubs have no logo in the catalog yet, and the row has room for Follow.
-- Text emphasis (D5 levels, T-033): the tile title in the header is the focus. Section headings and row titles are content (88%), meta lines meta (48%).
+- Teams are rows with their city or league, not a logo grid: the row has room for Follow.
+- Text emphasis (D25 levels, T-033): the tile title in the header is the focus. Section headings and row titles are content (88%), meta lines meta (48%).
 
 ## Dropped alternatives
 - Teams as a grid of logos grouped by division (league wireframe): no Follow on a logo. The grouping itself stays (PO 2026-12-03), as headed groups of rows once divisions are in the data.

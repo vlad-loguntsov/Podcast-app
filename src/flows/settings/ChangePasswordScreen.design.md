@@ -1,6 +1,6 @@
 # ChangePasswordScreen
 
-Status: approved 2026-12-03 · 91ffcf14cbec
+Status: approved 2026-12-04 · 5d4cfb688e63
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ChangePasswordScreen (`src/flows/settings/ChangePasswordScreen.tsx`)

@@ -52,6 +52,8 @@ export function useHomeFeed(
 
   const isCurrent = (entry: EpisodeEntry) =>
     player.nowPlaying?.id === entry.deck.id;
+  const isPlaying = (entry: HomeFeedEntry) =>
+    entry.kind === "episode" && isCurrent(entry) && player.playing;
   const playEntry = (entry: EpisodeEntry) => {
     if (isCurrent(entry)) {
       player.toggle();
@@ -83,11 +85,14 @@ export function useHomeFeed(
         artwork: entry.deck.artwork,
         progress: entry.row.progress,
         queued: entry.row.queued,
+        playing: isPlaying(entry),
       });
   };
   const toItem = (entry: HomeFeedEntry): HomeFeedItem => ({
-    ...entry,
-    playing: entry.kind === "episode" && isCurrent(entry) && player.playing,
+    ...(entry.kind === "episode"
+      ? { ...entry, row: actions.currentRow(entry.row) }
+      : entry),
+    playing: isPlaying(entry),
     longPress: longPressHandlers(() => openActions(entry)),
     onPlay: () => {
       if (entry.kind === "episode") playEntry(entry);

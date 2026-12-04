@@ -68,7 +68,21 @@ export function useShortsScreen(data: ShortsData) {
   const swipeStart = useRef<{ x: number; y: number } | null>(null);
   const swiped = useRef(false);
 
-  const shorts: ShortView[] = data.feeds[feed]
+  // A source followed in For you brings its shorts to Following right away
+  // (PO 2026-12-03).
+  const followedNow = data.feeds["for-you"].filter(
+    (short) =>
+      followOverrides[sourceKey(short.source)] &&
+      !data.feeds.following.some((item) => item.id === short.id),
+  );
+  const hasFollows =
+    data.hasFollows || Object.values(followOverrides).includes(true);
+
+  const shorts: ShortView[] = (
+    feed === "following"
+      ? [...data.feeds.following, ...followedNow]
+      : data.feeds["for-you"]
+  )
     .filter((short) => !hiddenIds.includes(short.id))
     .map((short) => ({
       ...short,
@@ -174,9 +188,17 @@ export function useShortsScreen(data: ShortsData) {
 
   const handleNotInterested = () => {
     if (!activeShort) return;
-    setHiddenIds([...hiddenIds, activeShort.id]);
+    const { id } = activeShort;
+    setHiddenIds([...hiddenIds, id]);
     setPaused(false);
-    toast("Got it. You'll see fewer shorts like this.", TOAST);
+    toast("Got it. You'll see fewer shorts like this.", {
+      ...TOAST,
+      action: {
+        label: "Undo",
+        onClick: () =>
+          setHiddenIds((hidden) => hidden.filter((item) => item !== id)),
+      },
+    });
   };
 
   const handleWatchForYou = () => switchFeed("for-you");
@@ -191,7 +213,7 @@ export function useShortsScreen(data: ShortsData) {
           actionLabel: "Start over",
           onAction: handleStartOver,
         }
-      : data.hasFollows
+      : hasFollows
         ? {
             icon: CheckCircleIcon,
             title: "You're all caught up",
@@ -220,7 +242,7 @@ export function useShortsScreen(data: ShortsData) {
     flashKey,
     muted,
     note:
-      !data.hasFollows && feed === "for-you"
+      !hasFollows && feed === "for-you"
         ? "Follow teams to fill Following"
         : undefined,
     endSlide: { ...endSlide, backdrop: endBackdrop },

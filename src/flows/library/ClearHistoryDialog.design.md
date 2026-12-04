@@ -1,6 +1,6 @@
 # ClearHistoryDialog
 
-Status: approved 2026-12-03 · c0d58fed34af
+Status: approved 2026-12-04 · 40d0651462f3
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ClearHistoryDialog (`src/flows/library/ClearHistoryDialog.tsx`)
@@ -24,7 +24,7 @@ Confirm before wiping the listening history (E3-5), opened from "Clear" in the H
 - Header: history icon tile in the destructive tint, "Clear history?", "This can't be undone."
 - A soft card lists what goes (every played episode leaves History) and what stays (follows, queue, Continue listening).
 - "Clear history" (solid destructive pill): empties the history (dev), closes, the page shows its empty state and a toast "History cleared".
-- Cancel, tapping outside or Escape: closes, nothing changes.
+- Cancel or Escape: closes, nothing changes. Tapping outside does nothing.
 
 ## Why this shape
 

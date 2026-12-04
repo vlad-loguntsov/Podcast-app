@@ -28,7 +28,7 @@ Terms of Service (E5-2, E1-5): the fan reads the document they agreed to at sign
 ## Why this shape
 - Native, readable text instead of the wireframe's PDF: it follows the phone's text size, works in dark mode and needs no PDF viewer. Same header and back pattern as every pushed page.
 - A heading per section lets people scan to what they need.
-- Text emphasis (D5 levels, T-033): the document title is the focus; section headings are content (88%).
+- Text emphasis (D25 levels, T-033): the document title is the focus; section headings are content (88%).
 
 ## Dropped alternatives
 - An embedded PDF viewer (wireframe frame 5): tiny text, pinch-zooming, no dark mode.

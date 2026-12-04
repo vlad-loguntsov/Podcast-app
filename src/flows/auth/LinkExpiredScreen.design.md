@@ -1,6 +1,6 @@
 # LinkExpiredScreen
 
-Status: approved 2026-12-03 · a4c03e60993c
+Status: approved 2026-12-04 · 3f08c456d0bf
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** LinkExpiredScreen (`src/flows/auth/LinkExpiredScreen.tsx`)

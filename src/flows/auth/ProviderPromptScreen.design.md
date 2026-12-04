@@ -1,6 +1,6 @@
 # ProviderPromptScreen
 
-Status: approved 2026-12-03 · 4b53e8e6ec7c
+Status: approved 2026-12-04 · 37a82ed3f034
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ProviderPromptScreen (`src/flows/auth/ProviderPromptScreen.tsx`)
@@ -22,8 +22,8 @@ Marks where the Apple or Google screen opens (E1-1, E1-2, E1-8, E1-9), so "Conti
 ## Behaviour for developers
 
 - Routes: `/welcome/apple`, `/welcome/google`, opened only from Welcome. The former `/sign-up/apple`, `/sign-up/google`, `/sign-in/apple`, `/sign-in/google` are gone (PO decision 2026-12-03: one button both signs up and signs in, so one path is enough).
-- A plain bottom sheet over a dimmed app page: title "Apple sign-in" or "Google sign-in", the line "The provider's own screen opens here.", Continue and Cancel.
-- Continue: "Connecting…" with a spinner for about a second (simulated), then the provider's answer decides where the fan lands: a new account → `/onboarding`; an account that already exists → signed in, `/` (Home).
+- A plain bottom sheet over an empty page with the app mark and name: title "Apple sign-in" or "Google sign-in", the line "The provider's own screen opens here.", Continue and Cancel.
+- Continue: "Connecting…" with a spinner for about a second (simulated), then the provider's answer decides where the fan lands: a new account → `/onboarding`; an account that already exists → signed in, `/home`.
 - PO decision 2026-12-03: an existing account signs in right away and lands on Home. No "Account exists" or "Welcome back" screen, no "Sign in instead" step. Mock: the `existingAccount` state (same sheet, Continue goes to Home).
 - Cancel, swipe down or closing → back to where the user came from (Welcome when there is no history).
 - Transitions (D6, T-044): opening and closing cross-fade, never slide: this is a system sheet over the app, not a pushed page. Continue landing on Onboarding or Home cross-fades too (leaving the signed-out frame).
@@ -36,7 +36,7 @@ Marks where the Apple or Google screen opens (E1-1, E1-2, E1-8, E1-9), so "Conti
 - One title for new and returning fans ("Apple sign-in"): the real providers show their own sign-in screen in both cases; whether a new account is created is the app's decision after it returns.
 - Continue and Cancel are the only two outcomes the app has to handle from the provider, so they are the only two buttons. Continue is the one white primary.
 - No extra screen for an existing account: the fan already proved who they are with Apple or Google, so asking them to "sign in instead" was a step with nothing to decide.
-- No logos and no provider colours (D13).
+- No provider logos and no provider colours.
 - The sheet is non-modal so the DevBar stays usable for reviewing states.
 
 ## Dropped alternatives

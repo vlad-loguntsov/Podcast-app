@@ -1,6 +1,6 @@
 # ChangeEmailSheet
 
-Status: approved 2026-12-03 · 812f22845d37
+Status: approved 2026-12-04 · 9d2f9ea64060
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ChangeEmailSheet (`src/flows/auth/ChangeEmailSheet.tsx`)
@@ -29,7 +29,7 @@ Fix the email address on Verify email (E1-4) without going back through the sign
 
 - A small sheet with one field keeps the user on Verify email, which is still where they need to be.
 - Send link is the white primary pill, Cancel a ghost button under it: the footer rule every sheet uses (T-030). An envelope tile heads the sheet.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
 
 ## Dropped alternatives
 

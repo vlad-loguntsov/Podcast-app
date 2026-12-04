@@ -1,6 +1,6 @@
 # BlockUserDialog
 
-Status: draft
+Status: approved 2026-12-04 · 01c6c68db0b9
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** BlockUserDialog (`src/flows/admin/BlockUserDialog.tsx`)

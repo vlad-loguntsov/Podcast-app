@@ -22,6 +22,8 @@ export type EpisodeActionTarget = {
   progress?: number;
   /** Waiting in the queue. */
   queued?: boolean;
+  /** Playing now: the sheet offers Pause, as the row does. */
+  playing?: boolean;
 };
 
 /** How a sheet action changed the queue; "restore" is Undo after "remove". */
@@ -57,8 +59,14 @@ export function useEpisodeSheet<Target extends EpisodeActionTarget>({
     onQueueChange
       ? Boolean(episode.queued)
       : (queuedById[episode.id] ?? Boolean(episode.queued));
-  const isStarted = (episode: EpisodeActionTarget) =>
+  const isStarted = (episode: Pick<EpisodeActionTarget, "id" | "progress">) =>
     !clearedById[episode.id] && (episode.progress ?? 0) > 0;
+
+  /** A row removed from Continue listening: no progress, its full length. */
+  const currentRow = (row: EpisodeRowData): EpisodeRowData =>
+    row.progress === undefined || isStarted(row)
+      ? row
+      : { ...row, progress: undefined, time: row.duration ?? row.time };
 
   const changeQueue = (episode: Target, change: EpisodeQueueChange) => {
     const queued = change !== "remove";
@@ -78,6 +86,7 @@ export function useEpisodeSheet<Target extends EpisodeActionTarget>({
     artwork: target?.artwork,
     started: target ? isStarted(target) : false,
     queued: target ? isQueued(target) : false,
+    playing: target?.playing,
     onPlay: () => {
       if (target) onPlay(target);
     },
@@ -123,6 +132,7 @@ export function useEpisodeSheet<Target extends EpisodeActionTarget>({
     open: (episode: Target) => setTarget(episode),
     isQueued,
     isStarted,
+    currentRow,
   };
 }
 
@@ -167,18 +177,14 @@ export function useEpisodeActions<Entry extends EpisodeEntry>(
   const isStarted = (entry: Entry) => actions.isStarted(toTarget(entry));
 
   const rowProps = (entry: Entry): EpisodeRowProps => {
-    const cleared =
-      entry.row.progress !== undefined && !actions.isStarted(toTarget(entry));
+    const playing = isPlaying?.(entry.row.id) ?? false;
+    const openActions = () => actions.open({ ...toTarget(entry), playing });
     return {
-      ...entry.row,
-      ...(cleared && {
-        progress: undefined,
-        time: entry.row.duration ?? entry.row.time,
-      }),
-      playing: isPlaying?.(entry.row.id) ?? false,
-      longPress: longPressHandlers(() => actions.open(toTarget(entry))),
+      ...actions.currentRow(entry.row),
+      playing,
+      longPress: longPressHandlers(openActions),
       onPlay: () => playEntry(entry),
-      onMore: () => actions.open(toTarget(entry)),
+      onMore: openActions,
     };
   };
 

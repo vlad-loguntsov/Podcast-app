@@ -1,6 +1,6 @@
 # TeamAboutSheet
 
-Status: approved 2026-12-03 · 9508fc8598f4
+Status: approved 2026-12-04 · 0ab2756f56f8
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** TeamAboutSheet (`src/flows/content/TeamAboutSheet.tsx`)
@@ -38,7 +38,7 @@ Shows the full About of a team (E3-11, E3-13) for fans who want more than the on
 - Links point only to places inside the app (show, league, city), so every row leads somewhere (P10) without inventing an official website.
 - Actions live here too because ⋯ → About is where fans look for "what can I do with this team"; Follow sits at the bottom as the one primary action only when it is still to do.
 - Square cover for the show, round images for league and city (D10).
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, rows on soft-fill cards, destructive rows in the destructive colour, white primary pill at the bottom.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, rows on soft-fill cards, destructive rows in the destructive colour, white primary pill at the bottom.
 - Text emphasis (D25, T-038): the team name is the focus; the story, achievements, section labels and link titles are content (88%); link kinds are meta (48%) like every typical row (D27). The story was at full white and competed with the name.
 - T-038: Unfollow moved off the Share card onto its own last card, like Follow actions and Profile photo (D22: destructive actions last, grouped by meaning). The body ends with room and fades out under the Follow pill instead of a hard edge.
 - T-043 (PO 2026-12-03): where the scrolling body meets the fixed header, content now fades out softly instead of being cut by a hard edge, with no line. It is a mask on the body (the shared `sheet-scroll-fade` edge of every scrolling sheet body), on the same eased curve as the app's other fades, so nothing is painted over the header art or the popover fill that could show as a seam. The top fade appears only once content is under the header, and the bottom fade above the footer goes away when the last row is reached, so the first and last rows are fully visible at the ends of the scroll.

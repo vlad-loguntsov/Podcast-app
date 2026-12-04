@@ -1,6 +1,6 @@
 # ForgotPasswordScreen
 
-Status: approved 2026-12-03 · cf5d6861a55d
+Status: approved 2026-12-04 · aa2ed27081ac
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ForgotPasswordScreen (`src/flows/auth/ForgotPasswordScreen.tsx`)
@@ -22,7 +22,7 @@ Users who forgot the password request a reset link (E1-10).
 ## Behaviour for developers
 
 - Email field; Send link is enabled when the email looks valid. Submit shows "Sending…", then the screen turns into "Check your inbox" for that address.
-- Check your inbox: Open email app → simulated inbox (new email → `/reset-password/k7f2q9`, older one → `/reset-password/expired`); Resend email → toast "Email resent", then a 30-second cooldown (disabled, "Resend in 0:29" counting down, then "Resend email" again); Back to sign in → `/sign-in`.
+- Check your inbox: Open email app → simulated inbox (new email → `/reset-password/k7f2q9`, older one → `/reset-password/expired`); Resend email → toast "Email resent", then a 30-second cooldown (disabled, "Resend in 0:30" counting down, then "Resend email" again); Back to sign in → `/sign-in`.
 - `sent`: the inbox step directly. `error`: "Couldn't send the link" banner. `loading`: sending.
 - The same message is shown whether or not an account exists for the email (developer rule, no account guessing).
 

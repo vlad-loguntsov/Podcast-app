@@ -1,6 +1,6 @@
 # NewsScreen
 
-Status: approved 2026-12-03 · 2c82c939b67c
+Status: approved 2026-12-04 · e292301e5cbb
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** NewsScreen (`src/flows/content/NewsScreen.tsx`)
@@ -27,13 +27,13 @@ The in-app news reader (E3-15, PD-27): a fan taps a news card or row and reads t
 - Read time (PO decision 2026-12-03): computed by the publishing tools and scripts and delivered with the story, as news systems usually do; the app only shows it.
 
 ## Why this shape
-- The compact top bar sits on the shared progressive blur, not a solid fill (PO 2026-12-03): the page stays visible under the bar and under the status bar, and every top bar in the app looks the same. Over the hero only Back and the more button show, on glass, so the imagery runs up under the clock.
+- The compact top bar sits on the shared progressive blur, not a solid fill (PO 2026-12-03): the page stays visible under the bar and under the status bar, and every top bar in the app looks the same. At the top of the page only Back and the more button show, with no glass, because the image starts below them.
 - The header image is a card, not full-bleed (PO 2026-12-03): framed like the news cards in the feed, so the article looks like the card that opened it, and the side margins keep the photo off the phone's edges. It is slightly wider than the text so it still leads the page.
 - Share opens the phone's own share sheet (useShare): people send links through their messengers, not by copying.
 - Reading comes first: a plain column with body text at the app's body size and no side content.
 - The meta line follows D7 (team tag, source, time at the right end), so the article looks like the card that opened it.
 - Related episodes sit at the end as the funnel from reading to listening (PD-27), using the shared episode row.
-- Text emphasis (D5 levels, T-033): the headline is the focus. Related headlines and section headings are content (88%), meta lines meta (48%).
+- Text emphasis (D25 levels, T-033): the headline is the focus. Related headlines and section headings are content (88%), meta lines meta (48%).
 
 ## Dropped alternatives
 - Full-bleed header image under the top bar: the PO found it heavy next to the card-based app.

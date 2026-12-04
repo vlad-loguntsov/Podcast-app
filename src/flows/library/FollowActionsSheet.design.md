@@ -1,6 +1,6 @@
 # FollowActionsSheet
 
-Status: approved 2026-12-03 · 4ed6c1f0c4da
+Status: approved 2026-12-04 · d4d2223908a3
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** FollowActionsSheet (`src/flows/library/FollowActionsSheet.tsx`)
@@ -35,10 +35,10 @@ Actions on one follow in Library (PD-25), opened from ⋯ or a long press on a f
 - Unfollow sits last on its own card in the destructive colour (PO 2026-12-03, T-030): every destructive row in a sheet looks the same; it still only opens the confirm.
 - Play latest comes first, on its own card, like Play in Episode actions (PO 2026-12-03): the quickest way to hear a team without opening its page, and the most common thing a fan wants from a follow. For a team it takes the newest episode across all its shows, because the fan follows the team, not one of its shows.
 - Go to comes next; the sheet repeats the row tap so the menu is never only about leaving.
-- T-038: "Open team" with an external-link icon read as leaving the app. It now uses the words of the other sheets ("Go to team", "Go to show"), and Share joins it, the same pair the team's About sheet has, so the menu is not a lone row above Unfollow. Since 2026-12-03 the icon is the one Go to arrow (PO: an arrow, not a mic or a shield), so every Go to row in the app reads the same.
+- T-038: "Open team" with an external-link icon read as leaving the app. It now uses the words of the other sheets ("Go to team", "Go to show"), and Share joins it, so the menu is not a lone row above Unfollow. Since 2026-12-03 the icon is the one Go to arrow (PO: an arrow, not a mic or a shield), so every Go to row in the app reads the same.
 - Unfollow hands over to the Unfollow confirm, which now shows this same crest or cover and the full name, so the two steps read as one story.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
-- Text emphasis (D5 levels, T-033): the follow name in the header is the focus; action rows are content (88%) through the shared sheet row style.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Text emphasis (D25 levels, T-033): the follow name in the header is the focus; action rows are content (88%) through the shared sheet row style.
 
 ## Dropped alternatives
 

@@ -15,10 +15,13 @@ import { TopBarButton } from "@/shared/ui/TopBarButton";
  * status bar (D17).
  */
 export function LibraryHeader({
+  canSearch,
   searching,
   query,
   onQueryChange,
   onClear,
+  onSearchFocus,
+  onSearchBlur,
   onOpenSearch,
   onCancel,
 }: LibraryHeaderProps) {
@@ -27,7 +30,7 @@ export function LibraryHeader({
       <ProgressiveBlur />
       {searching ? (
         <div className="flex h-14 items-center gap-2 px-4">
-          <div className="flex-1">
+          <div className="flex-1" onFocus={onSearchFocus} onBlur={onSearchBlur}>
             <SearchField
               autoFocus
               value={query}
@@ -49,13 +52,15 @@ export function LibraryHeader({
           <Heading level={2} as="h1" className="min-w-0 flex-1 truncate">
             Library
           </Heading>
-          <TopBarButton
-            aria-label="Search your library"
-            onClick={onOpenSearch}
-            className="-mr-2"
-          >
-            <MagnifyingGlassIcon weight="bold" />
-          </TopBarButton>
+          {canSearch && (
+            <TopBarButton
+              aria-label="Search your library"
+              onClick={onOpenSearch}
+              className="-mr-2"
+            >
+              <MagnifyingGlassIcon weight="bold" />
+            </TopBarButton>
+          )}
         </div>
       )}
     </header>

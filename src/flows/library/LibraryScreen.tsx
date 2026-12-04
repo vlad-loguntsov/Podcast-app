@@ -32,20 +32,26 @@ export default function LibraryScreen() {
   return (
     <AppScreen
       tab="library"
+      chromeHidden={ui.search.focused}
       miniPlayer={
-        <MiniPlayer
-          episode={ui.mini.episode}
-          playing={ui.mini.playing}
-          progress={ui.mini.progress}
-          onToggle={ui.mini.onToggle}
-        />
+        ui.search.focused ? undefined : (
+          <MiniPlayer
+            episode={ui.mini.episode}
+            playing={ui.mini.playing}
+            progress={ui.mini.progress}
+            onToggle={ui.mini.onToggle}
+          />
+        )
       }
     >
       <LibraryHeader
+        canSearch={ui.status === "ready"}
         searching={ui.search.open}
         query={ui.search.query}
         onQueryChange={ui.search.onChange}
         onClear={ui.search.onClear}
+        onSearchFocus={ui.search.onFocus}
+        onSearchBlur={ui.search.onBlur}
         onOpenSearch={ui.search.onOpen}
         onCancel={ui.search.onCancel}
       />

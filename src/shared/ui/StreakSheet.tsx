@@ -166,7 +166,9 @@ export function StreakSheet({
         </div>
 
         <DrawerFooter className="relative gap-2 pt-4">
-          {streak?.todayEpisode && onPlayToday && streak.status !== "active" ? (
+          {streak?.todayEpisode &&
+          onPlayToday &&
+          (streak.status === "pending" || streak.status === "broken") ? (
             <>
               <div className="mb-1 flex items-center gap-3 rounded-xl bg-fill-soft p-3">
                 <img

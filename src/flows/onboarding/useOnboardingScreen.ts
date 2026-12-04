@@ -247,11 +247,12 @@ export function useOnboardingScreen(data: OnboardingData) {
   // A team's own shows, then its league's show (the Wave is not in the
   // deck on this step, so league shows ride along with each team).
   const chipShows = centredTeam
-    ? data.shows.filter(
-        (show) =>
-          show.teamId === centredTeam.id ||
-          (!show.teamId && show.leagueId === centredTeam.leagueId),
-      )
+    ? [
+        ...data.shows.filter((show) => show.teamId === centredTeam.id),
+        ...data.shows.filter(
+          (show) => !show.teamId && show.leagueId === centredTeam.leagueId,
+        ),
+      ]
     : data.shows.filter(
         (show) =>
           !show.teamId &&

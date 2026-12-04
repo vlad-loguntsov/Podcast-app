@@ -1,6 +1,6 @@
 # PreferencesScreen
 
-Status: approved 2026-12-03 · 169d2cc251fa
+Status: approved 2026-12-04 · dbbedb8793fd
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** PreferencesScreen (`src/flows/settings/PreferencesScreen.tsx`)
@@ -35,7 +35,7 @@ Status: approved 2026-12-03 · 169d2cc251fa
 - Your wave is one row (T-040, PO: "three rows that lead to the same popup is wrong behaviour"). Three rows that all opened the same sheet promised three different places and delivered one. One row says what it does: there is one place to tune, the same as Home's right slot. The summary line keeps the at-a-glance answer the three values gave.
 - Your wave opens the Tune sheet instead of repeating its controls as rows (T-039): one place for the controls and their live preview, so the two entries can't drift apart, and the fan sees what a change does before saving. The row's summary still shows the saved values, so the page answers "how is my wave tuned" at a glance. It sits first because the wave is the daily habit; the follow lists below are longer and change less often.
 - Teams and topics in Your wave is not the same as following below: following decides what exists in the fan's world, Your wave only mutes some of it for the wave.
-- Text emphasis (D5 levels, T-033): the page title is the focus; switch labels are content (88%) because the switches are what the page is for, descriptions are meta (48%).
+- Text emphasis (D25 levels, T-033): the page title is the focus; switch labels are content (88%) because the switches are what the page is for, descriptions are meta (48%).
 
 ## Dropped alternatives
 - Three rows (Teams and topics, News or deep dives, Episode length) that all open the same sheet (T-039, dropped in T-040): each row looks like its own setting but opens the whole sheet, which reads as a mistake.

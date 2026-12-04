@@ -4,6 +4,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { EmptyState } from "@/shared/ui/EmptyState";
 import { EpisodeActionsSheet } from "@/shared/ui/EpisodeActionsSheet";
 import { ErrorState } from "@/shared/ui/ErrorState";
+import { ProgressiveBlur } from "@/shared/ui/ProgressiveBlur";
 import { ScreenHeader } from "@/shared/ui/ScreenHeader";
 import { Text } from "@/shared/ui/typography";
 import { PlayerFrame } from "./PlayerFrame";
@@ -25,8 +26,9 @@ export default function QueueScreen() {
     <PlayerFrame>
       <div
         ref={headerRef}
-        className="sticky top-(--devbar-height) z-30 -mt-(--safe-top) bg-background pt-(--safe-top)"
+        className="sticky top-(--devbar-height) isolate z-30 -mt-(--safe-top) pt-(--safe-top)"
       >
+        <ProgressiveBlur />
         <ScreenHeader title="Queue" onBack={queue.leave} />
       </div>
       {queue.status === "loading" ? (

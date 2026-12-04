@@ -1,6 +1,6 @@
 # LibraryScreen
 
-Status: approved 2026-12-03 · a21fefbc3c36
+Status: approved 2026-12-04 · d66e973e0206
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** LibraryScreen (`src/flows/library/LibraryScreen.tsx`)
@@ -21,7 +21,7 @@ The fan's own shelf (E3-1, E3-5, E3-7, PD-25): one tab that holds what they were
 
 ## Behaviour for developers
 
-- Header: "Library" + a search button. No streak chip here (it stays on Home). The header has no solid fill: it sits on the shared ProgressiveBlur (strongest blur and darkness at the top, clear at its lower edge), so the list slides under it with no line. Sticky under the DevBar, reaching up under the status bar (D17).
+- Header: "Library" + a search button. No streak chip here (it is on Home, Browse and Settings). The header has no solid fill: it sits on the shared ProgressiveBlur (strongest blur and darkness at the top, clear at its lower edge), so the list slides under it with no line. Sticky under the DevBar, reaching up under the status bar (D17).
 - Library search does not look through the queue (PO decision 2026-12-03): the queue is one tap away on the pinned Queue row and short, and its episodes would repeat what the fan just put there.
 - Search: the search button turns the header into the shared `SearchField` (focused, placeholder "Search your library") with Cancel at the right. While the field is empty the page stays as it is. With text, the page shows only matches, grouped Following (name, team or league; all follows, whatever chip is selected), Continue listening and History (episode title, show, team); empty groups are left out; the page jumps to the top when typing starts. Follow rows keep ⋯; episode rows keep Play (mini-player) and ⋯ (Episode actions sheet). No match: magnifier icon + "No results for “…” in your library" + what search looks through (PD-27, no button). Clear empties the field; Cancel closes search, clears the text and shows the library again. Search is not shown in loading and error.
 - Pinned rows, always shown when loaded: Continue listening → `/library/continue` (summary = number of started episodes); Queue → `/player/queue` (summary = current mix and how many episodes are next); History → `/library/history`.
@@ -30,7 +30,7 @@ The fan's own shelf (E3-1, E3-5, E3-7, PD-25): one tab that holds what they were
 - ⋯ or a long press on the row (PO decision 2026-12-03: every object with ⋯ also opens on a long press; 450 ms, cancelled by moving, no text selection, the click after it swallowed) → Follow actions sheet (Play latest, Go to team/show, Share, Unfollow). Play latest plays the follow's newest episode in the mini-player (a team: newest across its shows) and closes the sheet. Unfollow → Unfollow confirm sheet → the row leaves the list + toast "Unfollowed <name>". Never one tap, no swipe. Follow rows in search results behave the same.
 - A filter with no matches shows one muted line ("You don't follow any shows yet."). Unfollowing the last follow switches to the no-follows state.
 - States: default; no-follows (pinned rows stay, then icon + "Follow teams and shows to see them here" + Browse → `/browse`); loading (skeleton rows); error (text + Retry).
-- Mini-player shows the simulated now playing.
+- Mini-player shows the simulated now playing. It and the tab bar are hidden while the search field has focus (D6).
 
 ## Why this shape
 
@@ -46,7 +46,7 @@ The fan's own shelf (E3-1, E3-5, E3-7, PD-25): one tab that holds what they were
 - No Hosts chip: there is no host follow (PD-26).
 - Unfollow takes two deliberate steps (⋯, then confirm): unfollowing hurts the network, so it must never be effortless (PD-25), but it stays possible (E3-1).
 - Crest vs cover shape tells a team from a show at a glance, matching their pages (PD-26).
-- Text emphasis (D5 levels, T-033): the page title is the focus. Continue listening, Queue and History are utility rows (72%), quieter than the follows they sit above, because they are shortcuts (PO: the Continue listening title was too loud). "Following" and follow names are content (88%), the filter chips utility, meta lines meta (48%).
+- Text emphasis (D25 levels, T-033): the page title is the focus. Continue listening, Queue and History are utility rows (72%), quieter than the follows they sit above, because they are shortcuts (PO: the Continue listening title was too loud). "Following" and follow names are content (88%), the filter chips utility, meta lines meta (48%).
 - Typical objects (PO, T-034): follow rows and the pinned rows use the same two lines as every list row in the app: the title is `RowTitle` (15/20 semibold; content for follows, utility for the pinned shortcuts) and the meta line is small text (13/18) at the meta level, the size of the episode rows' meta. Before, the meta line was body size (15) and the titles medium weight, so Library rows looked like a different kind of row than the same team or show elsewhere.
 
 ## Dropped alternatives

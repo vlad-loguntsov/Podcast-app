@@ -60,7 +60,9 @@ export default function HostScreen() {
               {data.host.name}
             </Heading>
             <Text variant="muted">{data.host.role}</Text>
-            <Text className={`mt-3 ${ui.bioOpen ? "" : "line-clamp-2"}`}>
+            <Text
+              className={`mt-3 text-muted-foreground ${ui.bioOpen ? "" : "line-clamp-2"}`}
+            >
               {data.host.bio}
             </Text>
             <Button

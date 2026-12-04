@@ -1,6 +1,6 @@
 # EpisodeScreen
 
-Status: approved 2026-12-03 · 879ce0a386d5
+Status: approved 2026-12-04 · 5cc32b084e4c
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** EpisodeScreen (`src/flows/player/EpisodeScreen.tsx`)
@@ -22,11 +22,11 @@ The episode page (E3-4, E3-5, E3-7): what one episode is about before the fan pl
 - Nothing plays until Play. Whatever plays now continues in the mini-player above the tab bar (its Play/Pause works; tap opens the player).
 - Back chevron (glass circle, stays at the top while scrolling): back to where the fan came from; with no history, Home.
 - Artwork 224 px centred on the blurred-artwork background; video episodes show the 16:9 poster edge to edge with a round Play over it (same action as Play).
-- Title block as in the player: title, show (→ /shows/:id), team tag (→ /teams/:id), compact "+" Follow (toast "Followed"; ✓ → "Unfollow?" sheet → toast "Unfollowed").
+- Title block as in the player: title, show (→ /shows/:id), team tag (→ /teams/:id), compact "+" Follow (toast "Followed"; ✓ → "Unfollow <show>?" sheet → toast "Unfollowed <show>").
 - Play (pill, accent from the cover): reads Resume once the episode is started. Toast "Playing <title>", opens the player with this episode first.
-- Date · duration next to Play; ⋯ → shared episode actions sheet (Resume or Play, Play next, Add to queue or Remove from queue, Go to show, Share, Remove from Continue listening when started). Share is how this page is shared.
+- Date · duration next to Play; ⋯ → shared episode actions sheet (Resume or Play, Play next, Add to queue unless queued, Go to show, Share, Remove from queue when queued, Remove from Continue listening when started). Share is how this page is shared.
 - Started episodes show the listening progress and the time left under the Play row (E3-5).
-- Below: About this episode (3 lines, More/Less), Hosts (→ /hosts/:id), From the show (card → /shows/:id, with Follow), More episodes of the show (row → its episode page, Play → plays it, ⋯ → actions).
+- Below: About this episode (3 lines, More/Less), Hosts (→ /hosts/:id), From the show (card → /shows/:id, with Follow), More episodes of the show (row → its episode page, Play → plays it, or Pause on the one playing in the mini-player, ⋯ → actions).
 - States: `default`; `video` (a video episode); `loading` = skeleton artwork, title, Play and notes; `error` = "Couldn't load this episode" + Retry (shows the page). An unknown id also shows the error state.
 
 ## Why this shape
@@ -37,7 +37,7 @@ The episode page (E3-4, E3-5, E3-7): what one episode is about before the fan pl
 - The artwork is smaller than in the player so the title, Play and the start of the notes fit on the first screen above the mini-player.
 - Tab bar and mini-player stay (pushed page): the fan is browsing, not in the player sheet.
 - Date and duration sit next to Play, not under "About this episode", so they are not shown twice.
-- Text emphasis (D5 levels, T-033): the episode title is the focus. "About this episode", the show row name and More are content (88%); meta and notes timestamps stay lower.
+- Text emphasis (D25 levels, T-033): the episode title is the focus. "About this episode", the show row name and More are content (88%); meta and notes timestamps stay lower.
 
 ## Dropped alternatives
 - Autoplay on open: would interrupt what is playing now (PD-17).

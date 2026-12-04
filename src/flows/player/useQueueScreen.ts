@@ -118,6 +118,7 @@ export function useQueueScreen(data: QueueData) {
       title: item.title,
       showName: item.showName,
       showId: item.showId,
+      artwork: item.artwork,
       progress: item.progress,
       queued: upcomingIds.includes(item.id),
     });

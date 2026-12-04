@@ -1,6 +1,6 @@
 # BrowseScreen
 
-Status: approved 2026-12-03 · bdb91371aae5
+Status: approved 2026-12-04 · 4427a73f742c
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** BrowseScreen (`src/flows/browse/BrowseScreen.tsx`)
@@ -24,7 +24,7 @@ The Browse tab (E3-9, E3-10, E3-14): a fan who does not know exactly what to pla
 - Search field: the real shared `SearchField`, live on the page. Focusing it (a tap) turns Browse into search **in place**, with no route change: the title row collapses away, Cancel slides in at the right of the field, the Browse blocks are replaced by recent searches or results, and the page goes to the top. All of it animates for 200ms (title height and fade, Cancel width and fade, content fade); off under reduced motion. When the title had already scrolled away, the swap is instant (nothing to collapse).
 - Cancel: clears the field, closes the keyboard and brings Browse back at the scroll position it had, title included. Tapping the Browse tab while on Browse enters search the same way and focuses the field (the page does not change; tab bar `onReselect`).
 - Deep link `/browse/search` opens this same page already in search mode (kept for links into search and for the DevBar search states). Cancel there replaces the address with `/browse` and shows Browse from the top.
-- Search scroll: search content is part of the page and scrolls with it, like Browse itself. There is no fixed frame and nothing follows `window.visualViewport`. While the field has focus the tab bar and mini-player slide out (on iOS the layout viewport stays full height under the keyboard, so fixed bottom chrome could otherwise be panned into view); dragging the results closes the keyboard and brings them back. With the keyboard closed the results get the usual bottom padding above the mini-player and tab bar.
+- Search scroll: search content is part of the page and scrolls with it, like Browse itself. There is no fixed frame and nothing follows `window.visualViewport`. While the field has focus the tab bar slides out and the mini-player is hidden (on iOS the layout viewport stays full height under the keyboard, so fixed bottom chrome could otherwise be panned into view); dragging the results closes the keyboard and brings them back. With the keyboard closed the results get the usual bottom padding above the mini-player and tab bar.
 - Search, empty field: Recent searches. Tapping a row runs that search again; ✕ removes it; Clear removes all. With none: a search icon, "Find teams, shows and hosts" and a hint.
 - Search, typing: results update on every keystroke. One ranked list; chips All · Teams · Shows · Episodes · Hosts filter it (All by default; picking a chip shows only that kind and hides the Top result). Matching (mock): exact name, nickname, abbreviation (initials, "HCH") and city all count. Ties go to the broader thing: city, then team, show, host, episode.
 - Top result (All only): the best match as a large card. The card opens the page. Play starts its newest episode (a team plays its daily show, a host plays their show) and turns into Pause; cities have no Play. A city as the Top result opens `/browse/cities/:id`, and "Teams in <city>" lists its teams right under it.
@@ -40,7 +40,7 @@ The Browse tab (E3-9, E3-10, E3-14): a fan who does not know exactly what to pla
 - No follows: the same block becomes "Start with a team" with popular teams and Follow (PD-24 update); the card opens the team page.
 - New video episodes: a 16:9 thumbnail opens the episode page. Trending shorts: the shared shorts shelf; a preview opens `/shorts/:id`, See all opens `/shorts`. Hosts to know: circles open `/hosts/:id`; 16px between them, names on up to two centred lines. Cities: chips open `/browse/cities/:id`.
 - Mini-player: shown; starts on the app's now playing. Playback is simulated (PD-27).
-- States on `/browse`: default, no-follows, loading (skeletons in the banner, tile and row shapes), error (text + Retry; Retry reloads). The search field stays usable in loading and error. States on `/browse/search`: default (recent searches), results ("hawks"), results-city ("harbor"), results-abbreviation ("HCH"), no-results ("zzq"), empty-recent.
+- States on `/browse`: default, no-follows, loading (skeletons in the banner, tile and row shapes), error (text + Retry; Retry reloads). The search field stays usable in loading and error. States on `/browse/search`: default (recent searches), results (part of a name), results-city (a city), results-abbreviation (a team's initials), no-results ("zzq"), empty-recent.
 
 ## Why this shape
 - Search stays pinned while the title scrolls away (PO): search is the one control fans need at any depth of a long page, while the title only says where you are, and the tab bar already says that. Collapsing the title gives the scroll area back without losing search.
@@ -60,7 +60,7 @@ The Browse tab (E3-9, E3-10, E3-14): a fan who does not know exactly what to pla
 - "Because you follow" explains each suggestion in one line, which makes Follow feel personal instead of promotional (E3-14). Follow is on the card because the point of the block is to grow follows; everywhere else rows stay clean.
 - Rows and cards have no ⋯ or Play of their own (PD-23 extras: inline actions on every row look like spam). The banner is the only Play on the page.
 - Cities come last as compact chips: they are a secondary way in and are already in the tiles.
-- Text emphasis (D5 levels, T-033): the page title and the featured banner are the focus. Section headings ("Leagues and more", "Top shows"…) and the names in Top shows, video titles and reason cards are content (88%). Top-show ranks and city chips are utility (72%), so the names lead each row; recent searches are utility too (a shortcut list, not results). Every subtitle and meta line is meta (48%). The top result in search is the focus (full white). Tile titles stay white because they sit on coloured tiles.
+- Text emphasis (D25 levels, T-033): the page title and the featured banner are the focus. Section headings ("Leagues and more", "Top shows"…) and the names in Top shows, video titles and reason cards are content (88%). Top-show ranks and city chips are utility (72%), so the names lead each row; recent searches are utility too (a shortcut list, not results). Every subtitle and meta line is meta (48%). The top result in search is the focus (full white). Tile titles stay white because they sit on coloured tiles.
 
 ## Dropped alternatives
 - A solid pinned bar with 17px rounded corners under it (D19 first version): replaced by the shared progressive blur (PO 2026-12-03).

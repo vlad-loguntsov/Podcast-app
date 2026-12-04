@@ -1,6 +1,6 @@
 # ShortsMoreSheet
 
-Status: approved 2026-12-03 · 7d3dab9c9464
+Status: approved 2026-12-04 · 589c0fd9ee58
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ShortsMoreSheet (`src/flows/shorts/ShortsMoreSheet.tsx`)
@@ -33,9 +33,9 @@ The secondary actions for the short on screen (PD-18 top-left ⋯), kept off the
 - Only two actions. Share, report, save and like are out of scope for Shorts (PD-18), so the sheet stays short and doesn't promise features we don't have.
 - "Go to <source>" names the place, because a short can come from a show or a team (PD-27) and a generic "Go to show" would be wrong for team shorts.
 - Go to uses an arrow (PO 2026-12-03), the same icon on every Go to row in the app: the row is about going somewhere, and the name already says team or show.
-- T-038: grouped by meaning (D22): going somewhere and changing the feed are different kinds of action, so they sit on separate cards. The external-link icon read as leaving the app; the tile now shows what the source is, as in Episode actions and Follow actions.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
-- Text emphasis (D5 levels, T-033): the short's title in the header is the focus; action rows are content (88%) through the shared sheet row style.
+- T-038: grouped by meaning (D22): going somewhere and changing the feed are different kinds of action, so they sit on separate cards.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Text emphasis (D25 levels, T-033): the short's title in the header is the focus; action rows are content (88%) through the shared sheet row style.
 
 ## Dropped alternatives
 - A dropdown menu under ⋯: small tap targets over moving video; the sheet matches the rest of the app.

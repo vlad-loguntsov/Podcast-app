@@ -23,7 +23,7 @@ After Create account the user confirms the email address (E1-4): we tell them wh
 
 - Shows the address the link went to and that the link works for one day.
 - Open email app → simulated inbox sheet: the new email → `/verify-email/success`, the older one → `/verify-email/expired`.
-- Resend email → "Resending…" briefly, then toast "Email resent" and a 30-second cooldown: the button is disabled and reads "Resend in 0:29" … "0:01", then "Resend email" again. `loading`: resending; `error`: "Couldn't resend the email" banner, Resend retries (no cooldown, nothing was sent).
+- Resend email → "Resending…" briefly, then toast "Email resent" and a 30-second cooldown: the button is disabled and reads "Resend in 0:30" … "0:01", then "Resend email" again. `loading`: resending; `error`: "Couldn't resend the email" banner, Resend retries (no cooldown, nothing was sent).
 - Change email → sheet with the email field and Send link; sending updates the address on screen, shows a toast "Link sent to …" and starts the same cooldown (an email just went out).
 - Arriving from Request new link (`/verify-email?resent=1`) starts with the cooldown running.
 - Back → previous screen (Sign up).

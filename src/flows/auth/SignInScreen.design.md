@@ -1,6 +1,6 @@
 # SignInScreen
 
-Status: approved 2026-12-03 · adab4677e384
+Status: approved 2026-12-04 · 5aa01e001fa9
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** SignInScreen (`src/flows/auth/SignInScreen.tsx`)
@@ -21,7 +21,7 @@ Returning email users sign in (E1-7) or start a password reset (E1-10). Apple an
 
 ## Behaviour for developers
 
-- Reached only from the email screen (`/sign-up`, "Already have an account? Sign in"), and from Forgot password and Reset password on the way back.
+- Reached only from the email screen (`/sign-up`, "Already have an account? Sign in"), and from Forgot password, Reset password and Link expired on the way back.
 - PO decision 2026-12-03: Sign in is email and password only. The Apple and Google buttons and the "or" divider are removed; those fans use Welcome.
 - Email and Password (show/hide). Sign in is enabled when the email looks valid and the password is not empty; submit shows "Signing in…", then → `/home`. A blocked account → `/account-blocked`.
 - Forgot password? → `/forgot-password`.

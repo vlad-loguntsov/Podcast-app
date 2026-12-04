@@ -90,7 +90,7 @@ export function useTuneWave(
     cover: source.cover,
     title: source.title,
     summary: picked.length
-      ? `${picked.length} episodes · ${formatTotal(total)}`
+      ? `${picked.length} ${picked.length === 1 ? "episode" : "episodes"} · ${formatTotal(total)}`
       : "Nothing to play",
     teams: source.teams.map(item),
     topics: source.topics.map(item),

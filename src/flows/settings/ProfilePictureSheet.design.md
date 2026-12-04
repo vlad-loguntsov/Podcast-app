@@ -1,6 +1,6 @@
 # ProfilePictureSheet
 
-Status: approved 2026-12-03 · 009a72db17b2
+Status: approved 2026-12-04 · be588107e4b7
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** ProfilePictureSheet (`src/flows/settings/ProfilePictureSheet.tsx`)
@@ -33,8 +33,8 @@ Change or remove the profile photo (E5-6), opened from the profile block in Sett
 - Wording follows the wireframe (Take photo, Choose from library, Remove photo) rather than the card's "Upload / Change": it names where the picture comes from.
 - Remove is red and last, and hidden when there is nothing to remove.
 - The photo stays in the header as the context, like the crest on a team sheet: the fan sees what will change before picking.
-- Built on the one sheet base (T-030, proposed D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
-- Text emphasis (D5 levels, T-033): the sheet title and the photo are the focus; action rows are content (88%) through the shared sheet row style.
+- Built on the one sheet base (T-030, D22): handle, 28px top corners, popover fill, scrim, left-aligned header with context media, actions as rows (7px icon tile + label) on soft-fill cards like Settings (D14), destructive rows in the destructive colour, white primary pill and ghost secondary at the bottom. Every popup in the app now reads the same, which the PO asked for.
+- Text emphasis (D25 levels, T-033): the sheet title and the photo are the focus; action rows are content (88%) through the shared sheet row style.
 
 ## Dropped alternatives
 - A full page with an editor: too heavy for a one-tap change.

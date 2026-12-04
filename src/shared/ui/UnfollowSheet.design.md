@@ -1,6 +1,6 @@
 # UnfollowSheet
 
-Status: approved 2026-12-03 · 8c02fb9dbd18
+Status: approved 2026-12-04 · 8e8da44bd65b
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** UnfollowSheet (`src/shared/ui/UnfollowSheet.tsx`)
@@ -31,7 +31,7 @@ Follow is one tap; unfollow is one tap plus a confirm, because losing a team fro
 - PO 2026-12-03 (T-038): the old sheet (generic pink user-minus tile, short name, one grey line, a washed-out pink pill) read as an unfinished stub. A confirm has to show *what* it is about, so the header now carries the same crest, cover or photo as the page it came from; the badge says what will happen to it.
 - Full name in the question: the short name is for tags in a dense feed; a final decision names the object exactly.
 - The consequence is concrete and in the app's Terms (Home feed, Wave, notifications as Settings calls them), so the fan knows what they give up. "You can follow again at any time" takes the fear out without a second button.
-- The Unfollow pill is solid destructive with dark text, built like the white primary pill (D22 proposal): it reads as the real, final action. The old 15% tint looked disabled.
+- The Unfollow pill is solid destructive with dark text, built like the white primary pill (D22): it reads as the real, final action. The old 15% tint looked disabled.
 - Built on the one sheet base (D22): handle, 28px top corners, popover fill, scrim, left-aligned header, soft-fill card in the body, primary pill over a ghost Cancel. Delete account and Clear history use the same decision layout.
 
 ## Dropped alternatives

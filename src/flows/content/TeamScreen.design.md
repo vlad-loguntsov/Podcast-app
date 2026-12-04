@@ -1,6 +1,6 @@
 # TeamScreen
 
-Status: approved 2026-12-03 · d75482bd348a
+Status: approved 2026-12-04 · 3b06f7f46236
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** TeamScreen (`src/flows/content/TeamScreen.tsx`)
@@ -20,10 +20,11 @@ The team hub (PD-4, PD-20): a fan lands here from a team tag, a deck card, Brows
 
 ## Behaviour for developers
 - Back: returns to where the user came from; with no history, goes to Home. ⋯ menu (Go to rows anywhere use the one arrow icon, PO 2026-12-03): About <team>, Share (the phone's share sheet through the Web Share API; on desktop the link is copied with the toast "Link copied"), Unfollow (only while following; opens the Unfollow sheet).
+- Background: the team's video, muted and looping; a still picture when the team has no video.
 - Follow hybrid (PD-21): not following → a full-width "+ Follow" row under the About line. Tap → the team is followed, toast "Followed <team>", the row collapses (300 ms), the mix plate moves up and a ✓ badge pops onto the crest corner. Tap the ✓ badge → Unfollow sheet; Unfollow → toast "Unfollowed <team>", the row comes back. Unfollow is never one tap.
 - After scrolling past the hero the top bar shows, on the shared progressive blur (D19), the small crest, the short name and, while not following, a "+ Follow" pill.
 - Mix plate (T-036): a tap anywhere on the plate, or on its Play, starts "<Team> mix" and opens the full player playing it ("Playing from <Team> mix", the team's audio episodes). The plate morphs into the player the same way the mini-player does (its cover flies to the artwork spot; reduced motion = fade). Collapsing the player morphs back into the page's mini-player. With a real playback store the mini-player then shows the mix and the plate a listening bar with time left and Pause; Pause on the plate pauses in place without opening the player, and while the mix is loaded the mini-player opens the mix in the player too. Playback is simulated per page (PD-27), so in the prototype the page comes back with the catalog "now playing".
-- One-line About + More → About sheet (description and achievements).
+- One-line About + More → About sheet (see TeamAboutSheet).
 - Shorts shelf: last 7 days, newest first, up to 10; hidden when empty (no-shorts state). A preview opens /shorts/:id, See all opens /shorts.
 - Shows: the team's daily show first as a large card, then its other shows and the league's daily show as rows. Each has "+" Follow / ✓ (asks to unfollow). The tile opens /shows/:id.
 - Hosts: up to 3 large cards → /hosts/:id.
@@ -39,10 +40,10 @@ The team hub (PD-4, PD-20): a fan lands here from a team tag, a deck card, Brows
 - The name stays on one line and the meta line is quiet, so the crest + name read as one identity block.
 - Follow and Play are grouped right above the thumb: Follow row, then the mix plate. About sits between the title and the actions because it describes the title. Once followed, the row has no job left, so it folds into a small ✓ on the crest instead of a permanent "Following" button that would keep pushing the mix down.
 - The mix plate opens the player (PO, T-036): a mix is a listening session, so starting it should take the fan to the player like any other "play this" on a big card (the Home deck). The morph keeps the plate and the player one object, and collapsing returns to the same spot on the page. Pause stays in place because pausing needs no player.
-- Typical objects rule (PO, T-036): show rows and tiles use RowTitle for the title (content level) and the meta level for "Show · Hawks · 4 episodes", the same size and colour as the feed's episode meta lines. The mix plate's subtitle and time left are meta too.
+- Typical objects rule (PO, T-036): show rows use RowTitle for the title (content level; the large daily show card has a bigger title) and the meta level for "Daily · 4 episodes", the same size and colour as the feed's episode meta lines. The mix plate's subtitle and time left are meta too.
 - Shows lead the scroll because a show is the main thing a fan follows; the daily show is large because it is the one most fans want.
 - Event tags are filter chips with round topic icons, like every topic tag in the app, and stick so the filter stays reachable in a long feed.
-- Text emphasis (D5 levels, T-033): the team name is the focus (full white). Section headings (Shorts, Shows, Today), the mix plate title, show and host names and episode titles are content (88%). The about line stays utility (72%), More is content so it still reads as tappable, the secondary playoff badges are utility.
+- Text emphasis (D25 levels, T-033): the team name is the focus (full white). Section headings (Shorts, Shows, Today), the mix plate title, show and host names and episode titles are content (88%). The about line stays utility (72%), More is content so it still reads as tappable, the secondary playoff badges are utility.
 
 ## Dropped alternatives
 - Mix plays in place, only toggling Play/Pause (until T-036): the fan had no way to see what the mix was playing without finding the mini-player first.

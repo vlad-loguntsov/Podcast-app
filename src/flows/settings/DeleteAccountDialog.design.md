@@ -1,6 +1,6 @@
 # DeleteAccountDialog
 
-Status: approved 2026-12-03 · 087334e27715
+Status: approved 2026-12-04 · 6edf2a76b8ed
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** DeleteAccountDialog (`src/flows/settings/DeleteAccountDialog.tsx`)
@@ -23,7 +23,7 @@ Confirm account deletion (E5-7), opened from the quiet Delete account button at 
 - What goes, one line each on a soft card: followed teams and shows; queue, history and Continue listening; streak and profile.
 - The screen passes `avatar` (current photo) and `initials`.
 - Delete account (solid destructive pill): deletes the account (dev) and goes to `/welcome`.
-- Cancel, tapping outside or Escape: closes, nothing changes.
+- Cancel or Escape: closes, nothing changes. Tapping outside does nothing.
 - Password (PO decision 2026-12-03): deletion asks for the password first.
 
 ## Why this shape
@@ -33,7 +33,7 @@ Confirm account deletion (E5-7), opened from the quiet Delete account button at 
 - Same tokens as the sheets (D22): popover fill, 28px corners, scrim, left-aligned header, the main action as a full-width pill on top and a ghost Cancel under it.
 
 ## Dropped alternatives
-- Typing "DELETE" or the password to confirm: heavier than the wireframe asks; can be added if legal requires it.
+- Typing "DELETE" to confirm: the password already proves it is the owner.
 - A grace-period screen: not in the spec.
 - Side-by-side buttons on a grey footer band (shadcn default, before T-030).
 - A trash icon tile as the header (T-030): generic; the photo makes it personal and unmistakable.

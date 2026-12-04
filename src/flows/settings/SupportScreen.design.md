@@ -1,6 +1,6 @@
 # SupportScreen
 
-Status: approved 2026-12-03 · 51772584f1e5
+Status: approved 2026-12-04 · cf6e72f9516a
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** SupportScreen (`src/flows/settings/SupportScreen.tsx`)
@@ -27,7 +27,7 @@ Support (E5-4): the fan finds a quick answer or writes to support.
 ## Why this shape
 - The email row comes first because the spec asks for it; the FAQ below answers the usual questions before people write.
 - An accordion keeps five questions scannable on one screen.
-- Text emphasis (D5 levels, T-033): the page title is the focus; "Common questions" is a content heading (88%); the link rows are utility (72%), as in Settings.
+- Text emphasis (D25 levels, T-033): the page title is the focus; "Common questions" is a content heading (88%); the link rows are utility (72%), as in Settings.
 
 ## Dropped alternatives
 - In-app chat: not in the spec and needs a backend.

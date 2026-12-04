@@ -1,6 +1,6 @@
 # SignUpScreen
 
-Status: approved 2026-12-03 · 7fad11b63ae4
+Status: approved 2026-12-04 · 471fc1d1a5ff
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** SignUpScreen (`src/flows/auth/SignUpScreen.tsx`)

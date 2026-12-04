@@ -1,6 +1,6 @@
 # LaunchScreen
 
-Status: draft
+Status: approved 2026-12-04 · 16e951cb3d3d
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** LaunchScreen (`src/flows/auth/LaunchScreen.tsx`)

@@ -1,6 +1,6 @@
 # TuneWaveSheet
 
-Status: approved 2026-12-03 · 37e63ba99ebb
+Status: approved 2026-12-04 · d6a66447ff72
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** TuneWaveSheet (`src/shared/ui/TuneWaveSheet.tsx`)
@@ -19,16 +19,16 @@ Status: approved 2026-12-03 · 37e63ba99ebb
 Lets the listener shape their wave without leaving Home: which teams and topics it plays, more news or more deep dives, and how long the episodes are. They see the result before they play it.
 
 ## Behaviour for developers
-- Opens from "Tune your wave" in the deck controls, shown when the wave is the centre card, and from the three rows of Settings → Preferences → Your wave (PO decision 2026-12-03).
+- Opens from "Tune your wave" in the deck controls, shown when the wave is the centre card, and from the Tune your wave row in Settings → Preferences → Your wave (PO decision 2026-12-03).
 - The tuning is remembered (PO decision 2026-12-03): the sheet always opens on the saved tuning; the wave card holds the pool with the saved tuning. Home and Preferences edit the same setting. Storage is the developer's; in the prototype the mock's saved tuning (Game recap off, so Reset shows at once) is where both start, and a change lives for the page. Shared parts: `src/shared/ui/waveTuning.ts` (types, options, how a tuning picks the wave), `src/shared/hooks/useTuneWave.ts`.
-- Header: the wave card's art (blurred, fading into the sheet), its title, "Tune your wave" and a live summary of the result ("4 episodes · 1 h 31 min") with the covers of those episodes. The summary is announced to screen readers when it changes.
-- Teams and Topics: chips, all on by default. On = soft fill, full-colour logo, check. Off = thin outline, grey logo, plus. An episode about a team that is off, or tagged with a topic that is off, leaves the wave. League-wide episodes stay unless their topic is off.
+- Header: the wave card's art (blurred, fading into the sheet), its title, "Tune your wave" and a live summary of the result ("4 episodes · 1 h 47 min") with the covers of those episodes. The summary is announced to screen readers when it changes.
+- Teams and Topics: chips, all on by default. On = white fill with dark text, full-colour logo, check. Off = soft fill, grey logo, plus. An episode about a team that is off, or tagged with a topic that is off, leaves the wave. League-wide episodes stay unless their topic is off.
 - Mix: More news · Balanced · Deep dives (segmented, one always on). More news puts news first, Deep dives puts analysis first; Balanced keeps the wave's own order.
 - Episode length: Any length · Under 25 min · 25 min+.
 - In your wave: the first four episodes the wave will play (number, cover, title, show and length, a News or Deep dive tag). Reset appears once anything differs from the default and puts every control back.
 - Nothing matches: In your wave shows "Nothing matches" with a hint, the summary says "Nothing to play" and Play wave is disabled.
 - Play wave (Home): saves the tuning, the wave card takes the In your wave episodes, plays from the first one, the sheet closes, toast "Your wave is updated". All preferences goes to `/settings/preferences`.
-- Save (Preferences): saves the tuning, the sheet closes, toast "Your wave is saved", the Preferences rows show the new values. Cancel closes it.
+- Save (Preferences): saves the tuning, the sheet closes, toast "Your wave is saved", the Preferences row shows the new values. Cancel closes it.
 - Closing any other way drops the changes; the next open starts from the saved tuning again.
 - The wave is audio only: video episodes never appear here (they stay in the feed, on shows and in the player).
 - Empty state (no followed teams): the Teams group is hidden; topics, mix and length still work on the curated wave.

@@ -1,6 +1,6 @@
 # AdminSignInScreen
 
-Status: draft
+Status: approved 2026-12-04 · 93fcacda3f2a
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** AdminSignInScreen (`src/flows/admin/AdminSignInScreen.tsx`)

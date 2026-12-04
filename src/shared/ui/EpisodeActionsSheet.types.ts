@@ -7,6 +7,8 @@ export type EpisodeActionsSheetProps = {
   artwork?: string;
   /** Started (progress > 0): Play reads Resume and Remove from Continue listening shows. */
   started?: boolean;
+  /** Playing now: Play reads Pause and `onPlay` pauses it. */
+  playing?: boolean;
   /** In the queue: Remove from queue replaces Add to queue. */
   queued?: boolean;
   /** Each action closes the sheet; the parent shows the toast or navigates. */

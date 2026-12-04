@@ -8,7 +8,8 @@ Status: approved 2026-12-04
 - Fans follow teams and shows, then get a personal feed of episodes, news and shorts for them.
 - They play audio and video episodes in a full player, keep a queue, and pick up where they left off.
 - Fans sign up or sign in, set preferences in onboarding, and manage their account in Settings.
-- Phone viewport only (about 390px wide), English, US formats. On-demand only, no live streams.
+- The fan app is for phones only (about 390px wide). English, US formats. On-demand only, no live streams.
+- The admin panel is a separate part (PO 2026-12-04): a web page where company admins find users, see their activity and block or unblock them. It works on a computer, a tablet and a phone.
 - Clickable front-end on mock data: fictional teams, shows and hosts. No real backend.
 
 ## Rules
@@ -90,11 +91,11 @@ Status: approved 2026-12-04
 - **D12** Video surfaces are always dark, whatever the theme. Used by: ShortsScreen, PlayerScreen.
 - **D13** Signed-out screens have only a Back chevron, a large title and the primary button at the bottom. Continue with Apple or Google signs up and signs in in one step, and an existing account goes straight to Home (PO 2026-12-03). Sign in by email is reached from the email screen. The Apple and Google buttons follow those companies' guidelines. Used by: all Auth screens.
 - **D14** Settings pages are grouped lists on soft cards, with an icon per row and a chevron only where the row opens something. Used by: SettingsScreen and its pages.
-- **D15** Home's right control follows the card: Back to now playing on another episode or mix, Tune your wave on the Wave, Save to Library on system cards. Used by: HomeScreen.
+- **D15** Home's right control follows the card: Back to now playing on another episode or mix, Tune your wave on the Wave, Save to Library on a team mix. Used by: HomeScreen.
 - **D16** Onboarding builds the Home deck in place: picks fly into it and the Wave joins last, at the front. Play then hands over to Home without a jump. Used by: OnboardingScreen, HomeScreen.
 - **D17** Content runs under the status bar, and top bars cover it with their blur. Used by: every screen.
 - **D18** The Wave is audio only. Video episodes stay in the feed, on show pages and in the player. Used by: HomeScreen, TuneWaveSheet, PlayerScreen, OnboardingScreen.
-- **D19** Top bars have no fill: content blurs and fades under them. Every fade in the app uses one curve, so no bands or hard edges show. On tab pages the title scrolls away and the main control stays (search in Browse, tags on Home). Used by: every screen.
+- **D19** Top bars have no fill: content blurs and fades under them. Every fade in the app uses one curve, so no bands or hard edges show. On tab pages the title scrolls away and the main control stays (search in Browse, tags on Home). Library and Settings have no such control, so their short title stays. Used by: every screen.
 - **D20** Removing something from a list never asks first: it happens at once, with Undo. Destructive account actions ask for confirmation. Used by: EpisodeActionsSheet, QueueScreen, ContinueListeningScreen, SettingsScreen.
 - **D21** One search field everywhere. Used by: BrowseScreen, LibraryScreen, OnboardingScreen.
 - **D22** One base for every sheet and dialog.

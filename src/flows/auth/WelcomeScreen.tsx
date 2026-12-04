@@ -26,7 +26,14 @@ export default function WelcomeScreen() {
             muted
             loop
             playsInline
-            className="size-full object-cover"
+            className="size-full object-cover motion-reduce:hidden"
+          />
+        )}
+        {data.posterSrc && (
+          <img
+            src={data.posterSrc}
+            alt=""
+            className="hidden size-full object-cover motion-reduce:block"
           />
         )}
         <div className="absolute inset-x-0 top-0 h-40 edge-fade [--edge-fade-max:45%]" />

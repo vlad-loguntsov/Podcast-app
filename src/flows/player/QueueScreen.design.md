@@ -1,6 +1,6 @@
 # QueueScreen
 
-Status: approved 2026-12-03 · 87443e7f3dcc
+Status: approved 2026-12-04 · b5b47687cefe
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** QueueScreen (`src/flows/player/QueueScreen.tsx`)
@@ -16,7 +16,7 @@ Status: approved 2026-12-03 · 87443e7f3dcc
 <!-- facts:end -->
 
 ## Purpose
-The queue (E3-7, PD-14): the content of what is playing now, in order. The fan sees what already played, what plays now and what comes next, starts any item, and manages items with Play next / Add to queue. Opened from the player's Up next ("Queue"), and later from the Home deck's left control and Library.
+The queue (E3-7, PD-14): the content of what is playing now, in order. The fan sees what already played, what plays now and what comes next, starts any item, and manages items with Play next / Add to queue. Opened from the player's Up next ("Queue"), the Home deck's left control and Library.
 
 ## Behaviour for developers
 - Sticky header "Queue" with a back chevron (back to where the fan came from; with no history, /player). Under it "Playing from <mix>".
@@ -26,7 +26,8 @@ The queue (E3-7, PD-14): the content of what is playing now, in order. The fan s
 - Opens scrolled so the current item is in view.
 - "Jump to current" pill appears at the bottom when the current item is scrolled out of view (arrow up or down shows where it is); tap scrolls it back to the centre, the pill disappears.
 - Tap a history or upcoming row: toast "Playing <title>" and the player opens with that episode. Tap the current row: opens the player.
-- ⋯ or a long press on any row (PO decision 2026-12-03: 450 ms; moving cancels, the tap that follows is swallowed so the row doesn't also play, no text selection, the row highlights while held) → shared episode actions sheet: Play (as row tap; Resume when started), Play next (moves it to the top of Next, toast "Playing next"), Add to queue (moves it to the end, toast "Added to queue") or, for rows in Next, Remove from queue (the row leaves Next; toast "Removed from queue" with Undo, which puts it back in its place), Go to show, Share. Changes last for the session (PD-27).
+- ⋯ or a long press on any row (PO decision 2026-12-03: 450 ms; moving cancels, the tap that follows is swallowed so the row doesn't also play, no text selection, the row highlights while held) → shared episode actions sheet: Play (as row tap; Resume when started), Play next (moves it to the top of Next, toast "Playing next"), Add to queue (moves it to the end, toast "Added to queue"; not for rows in Next), Go to show, Share, then for rows in Next Remove from queue (the row leaves Next; toast "Removed from queue" with Undo, which puts it back in its place) and for started episodes Remove from Continue listening. In the prototype changes last while the page is open (PD-27).
+- An episode that can't be played is skipped automatically (E3-6): when its turn comes, a developer must move on to the next episode in the queue that can play. In the prototype every queued episode plays and this page shows no skip; the skip shows only in the player's `error` state.
 - States: `default`; `empty` = "Nothing queued", "Add episodes with Play next or Add to queue.", button "Play your wave" (toast, opens the player); `loading` = skeleton rows; `error` = "Couldn't load the queue" + Retry (shows the queue).
 
 ## Why this shape
@@ -39,7 +40,7 @@ The queue (E3-7, PD-14): the content of what is playing now, in order. The fan s
 - No tab bar or mini-player: the queue belongs to the player sheet.
 - Slides like every other pushed page (PO 2026-12-03, "the Queue button on Home doesn't have the smooth page slide"): Queue is a page with a back chevron, so it moves the way the chevron promises. It used to appear instantly because the slide lived only in AppScreen; the player frame now uses the same transition, not a second one.
 - Header owns the safe area (PO wave 3 bug "strip under the header"): before, the page frame padded `--safe-top` above a header that stuck at the very top. At rest that left an empty band of background next to the header (28px plus the status bar on the installed app), and once scrolled the header stuck under the status bar with the page's padding gone. The same wrapper pattern as the Library header (pull up by `--safe-top`, pad it back) fixes both and needs no change to the shared ScreenHeader.
-- Text emphasis (D5 levels, T-033): the page title and the current episode are the focus (full white); the other queued titles are content (88%), so the playing one stands out without a separate colour.
+- Text emphasis (D25 levels, T-033): the page title and the current episode are the focus (full white); the other queued titles are content (88%), so the playing one stands out without a separate colour.
 
 ## Dropped alternatives
 - Drag to reorder: not needed for this release (card T-011).

@@ -1,6 +1,6 @@
 # LogOutDialog
 
-Status: approved 2026-12-03 · de52282626dd
+Status: approved 2026-12-04 · ce41cd24acce
 
 <!-- facts:begin (generated from code; never edit by hand) -->
 - **View:** LogOutDialog (`src/flows/settings/LogOutDialog.tsx`)
@@ -22,7 +22,7 @@ Confirm before logging out (E1-12), opened from Log out in Settings, so a stray 
 - Header: the fan's profile photo (initials when there is none) at 64px, round, with a small white log-out badge; "Log out?"; the signed-in email on its own line; then what stays saved (follows, queue, history).
 - The screen passes `email`, `avatar` (the current photo, after any change in the Profile photo sheet) and `initials`.
 - Log out: signs out (dev) and goes to `/welcome`.
-- Cancel, tapping outside or Escape: closes, nothing changes.
+- Cancel or Escape: closes, nothing changes. Tapping outside does nothing.
 
 ## Why this shape
 - A centred alert dialog is the standard confirm for a session-ending action; two buttons, the action on top on phones.
