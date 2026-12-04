@@ -1,0 +1,18 @@
+variables:
+  GIT_DEPTH: "0"
+  FOUNDRY_CI_IMAGE: "node:24.22.2"
+workflow:
+  rules:
+    - if: '$FOUNDRY_RUNNER_TAG == null || $FOUNDRY_RUNNER_TAG == ""'
+      when: never
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"'
+    - when: never
+check:
+  rules:
+    - when: on_success
+  image: "$FOUNDRY_CI_IMAGE"
+  tags:
+    - "$FOUNDRY_RUNNER_TAG"
+  script:
+    - node scripts/ci.mjs

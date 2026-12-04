@@ -1,0 +1,685 @@
+/* src/theme/theme.css
+ *
+ * DESIGNER-OWNED. The single source of colour, radius and font for the app.
+ *
+ * This is the shadcn equivalent of tokens.ts in the antd/MUI packs — and note
+ * the inversion: those packs BANNED CSS outright and put colour in a .ts file.
+ * Here it is the opposite. shadcn's theme is a set of CSS custom properties, so
+ * this file is the one place raw colour values are allowed, and the ESLint
+ * colour bans exist to stop colour leaking anywhere else.
+ *
+ * ── How the three layers connect ──────────────────────────────────────────
+ *
+ *   :root / .dark   define --primary, --background, ... as oklch values
+ *   @theme inline   maps them to --color-* so Tailwind emits bg-primary etc.
+ *   your components use bg-primary / text-muted-foreground and nothing else
+ *
+ * Skip the @theme inline block and the variables still exist but no utility
+ * class is generated for them: bg-primary silently does nothing. That block is
+ * not optional decoration.
+ *
+ * ── Editing this file ─────────────────────────────────────────────────────
+ *
+ * Change a value here and every screen, every story and the Theme Showcase
+ * move together. That is the whole point — if a screen doesn't move, someone
+ * bypassed the theme, and the lint rules should have caught it.
+ *
+ * Values are oklch(L C H). L is lightness 0–1, C is chroma (0 = grey), H is
+ * hue in degrees. `oklch(0.6 0.2 250)` is a mid blue. You do not need to hand-
+ * write these — https://ui.shadcn.com/themes generates a full block to paste
+ * over the two below.
+ *
+ * ALWAYS change a colour in PAIRS. --primary and --primary-foreground are what
+ * goes on it; a new --primary without a matching --primary-foreground gives you
+ * unreadable text somewhere you won't notice until review.
+ */
+
+@import "tailwindcss";
+@import "tw-animate-css";
+/* shadcn's own Tailwind variants and utilities: data-checked, data-open,
+ * data-active, data-horizontal, … plus no-scrollbar, scroll-fade, shimmer and
+ * the accordion keyframes. Every component in src/components/ui styles its
+ * states with them. Remove this and nothing fails to build — Tailwind reads
+ * data-checked: as a plain [data-checked] selector that Radix never sets — but
+ * switches, checkboxes, radios, tabs and menus lose their checked, active and
+ * open styles. */
+@import "shadcn/tailwind.css";
+
+/* Dark mode is a class on <html>, toggled by src/theme/ThemeProvider.tsx.
+ * Tailwind v4 has no darkMode config option — this @custom-variant IS the
+ * configuration. Remove it and every dark: utility in the app stops working,
+ * including all of shadcn's own. */
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-chrome: var(--chrome);
+  --color-chrome-foreground: var(--chrome-foreground);
+  --color-fill-soft: var(--fill-soft);
+  --color-glass: var(--glass);
+  --color-glass-dark: var(--glass-dark);
+  --color-content-foreground: var(--content-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-track: var(--track);
+  --color-scrim: var(--scrim);
+  --color-hairline: var(--hairline);
+  /* Destructive tint: icon tiles and the error banner (D22, T-047). */
+  --color-destructive-soft: color-mix(
+    in oklch,
+    var(--destructive) 15%,
+    transparent
+  );
+
+  /* shadow-push: the edge of a page sliding in over the previous one (D6). */
+  --shadow-push: -12px 0 32px -8px var(--scrim);
+  /* shadow-panel: a panel rising over the page from below (onboarding). */
+  --shadow-panel: 0 -24px 60px -20px var(--background);
+  /* shadow-chrome: the mini-player card lifting off the page (D6). */
+  --shadow-chrome: 0 8px 24px -12px var(--scrim);
+}
+
+/* ── Type scale (Brand D4, D8) ──
+ * Named text styles beyond Heading and Text, one Tailwind text-* utility each
+ * (size, line height, weight, tracking). Apply them only through their thin
+ * shared components (RowTitle, Caption, MetaTime, Monogram), never at a call
+ * site. Colour is never part of a text style: use the tone-* utilities. */
+@theme {
+  /* RowTitle: row, card and mini-player titles, 15/20 semibold. */
+  --text-row-title: 0.9375rem;
+  --text-row-title--line-height: 1.25rem;
+  --text-row-title--font-weight: 600;
+  /* Caption: tab labels, tag names, shorts labels, 11/14 medium. */
+  --text-caption: 0.6875rem;
+  --text-caption--line-height: 0.875rem;
+  --text-caption--font-weight: 500;
+  /* MetaTime: the time at the right end of a meta line, 13/18 medium
+   * (tabular figures come from the body, D3). */
+  --text-meta: 0.8125rem;
+  --text-meta--line-height: 1.125rem;
+  --text-meta--font-weight: 500;
+  /* Monogram: initials in an avatar or crest, 19/24 semibold. */
+  --text-monogram: 1.1875rem;
+  --text-monogram--line-height: 1.5rem;
+  --text-monogram--font-weight: 600;
+  --text-monogram--letter-spacing: -0.025em;
+
+  /* Brand sizes on the stock Tailwind tokens, so Heading, Text and the
+   * shadcn controls pick them up without edits. text-base keeps the pack
+   * value (16/24). Order: size / line height. */
+  --text-3xl: 2.125rem; /* 34 / 40  Heading 1 */
+  --text-3xl--line-height: 2.5rem;
+  --text-2xl: 1.5rem; /* 24 / 30  Heading 2 */
+  --text-2xl--line-height: 1.875rem;
+  --text-lg: 1.1875rem; /* 19 / 24  Heading 3 */
+  --text-lg--line-height: 1.5rem;
+  --text-sm: 0.9375rem; /* 15 / 22  body, muted, most controls */
+  --text-sm--line-height: 1.375rem;
+  --text-xs: 0.8125rem; /* 13 / 18  small, badges, labels */
+  --text-xs--line-height: 1.125rem;
+
+  /* ── Shadows on imagery and floating controls (T-047) ──
+   * shadow-cover: large artwork (show cover, player and episode artwork,
+   *   tile art). shadow-thumb: small artwork stacked or tilted over a
+   *   surface (deck fan, crests in sheets, tile rail art). shadow-float:
+   *   controls that float over content (accent Play, the queue pill, the
+   *   compact player bar, the speed list). shadow-push (in the inline block
+   *   above, it reads the mode's scrim): the edge of a page sliding in over
+   *   the previous one. */
+  --shadow-cover: 0 25px 50px -12px oklch(0 0 0 / 25%);
+  --shadow-thumb:
+    0 10px 15px -3px oklch(0 0 0 / 10%), 0 4px 6px -4px oklch(0 0 0 / 10%);
+  --shadow-float:
+    0 20px 25px -5px oklch(0 0 0 / 10%), 0 8px 10px -6px oklch(0 0 0 / 10%);
+}
+
+/* ── Light ── */
+:root {
+  /* Published by the DevBar while it is visible; 0px everywhere else, so the
+   * same `top-(--devbar-height)` markup is correct in production and in
+   * Storybook. Anchor fixed or sticky app chrome to this — see DevBar.tsx. */
+  --devbar-height: 0px;
+  /* D28: the one blur strength of every glass surface. */
+  --glass-blur: 16px;
+
+  /* Brand basics. Also set the primary pair in the Dark section below.
+   Change --spacing for density; 0.25rem is Tailwind’s default. */
+  /* Brand D2: rounded, the pack's "rounded" step. 0.75rem gives sm ~7px, md ~10px, lg 12px, xl ~17px. */
+  --radius: 0.75rem;
+  --spacing: 0.25rem;
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+
+  /* ↓ Brand colour goes here. This is almost always the first edit. */
+  /* Brand D1 (light, secondary mode): primary is the text colour, #1A1A1A / #FFFFFF (PO 2026-12-03: no pure brand colour) */
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(1 0 0);
+
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.97 0.01 17);
+
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  /* primary at 60% (D1) */
+  --ring: oklch(0.205 0 0 / 60%);
+
+  /* Brand chart set, same in both modes: pink, violet, blue, orange, mint */
+  --chart-1: oklch(0.695 0.223 355.3);
+  --chart-2: oklch(0.612 0.229 291.4);
+  --chart-3: oklch(0.648 0.189 258.5);
+  --chart-4: oklch(0.75 0.167 50.5);
+  --chart-5: oklch(0.775 0.145 169.1);
+
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.205 0 0 / 60%);
+
+  /* App chrome (Decision D5). Light values mirror the dark intent on white. */
+  /* Opaque fill of the tab bar and mini-player: black 4% over the background. */
+  --chrome: oklch(0.965 0 0);
+  --chrome-foreground: oklch(0.145 0 0);
+  /* Soft fill of tags, chips, icon tiles and the row press highlight. */
+  --fill-soft: oklch(0 0 0 / 5%);
+  /* Glass over imagery (the `glass` utility adds the blur). */
+  --glass: oklch(1 0 0 / 60%);
+  /* Dark glass: panels and badges over video and photos (`glass-dark`). */
+  --glass-dark: oklch(1 0 0 / 70%);
+  /* Text emphasis, four levels (D5, T-033), light mirrors dark:
+   * focus = --foreground, content = --content-foreground,
+   * utility = --muted-foreground, meta = --subtle-foreground. */
+  /* Content text: section headings, row and card titles. Text at 88%. */
+  --content-foreground: oklch(0.145 0 0 / 88%);
+  /* Tertiary text: meta lines, times, inactive tabs. Text at 48%, as in dark. */
+  --subtle-foreground: oklch(0.145 0 0 / 48%);
+  /* Progress track behind a listening bar. */
+  --track: oklch(0 0 0 / 10%);
+  /* Overlay over imagery and behind sheets. */
+  --scrim: oklch(0 0 0 / 40%);
+  /* Hairline: the one outline on imagery (crests, covers, deck cards). */
+  --hairline: oklch(0 0 0 / 10%);
+}
+
+/* ── Dark ──
+ * Not optional. The DevBar has a theme toggle, the Theme Showcase renders both,
+ * and shadcn's own components ship dark: variants. Leave these at the defaults
+ * until the light palette is settled, then tune. */
+.dark {
+  /* Brand D1: dark-first. Near-black base (#0B0B0F), raised surfaces
+   * #1B1B22 (card) and #24242D (popover, secondary, muted). */
+  --background: oklch(0.152 0.009 285.3);
+  --foreground: oklch(0.968 0.003 286.4);
+  --card: oklch(0.225 0.014 285.3);
+  --card-foreground: oklch(0.968 0.003 286.4);
+  --popover: oklch(0.264 0.017 285.2);
+  --popover-foreground: oklch(0.968 0.003 286.4);
+
+  /* White with dark text: #FFFFFF / #0B0B0F (PO 2026-12-03: white instead of the pure brand violet) */
+  --primary: oklch(1 0 0);
+  --primary-foreground: oklch(0.152 0.009 285.3);
+
+  --secondary: oklch(0.264 0.017 285.2);
+  --secondary-foreground: oklch(0.968 0.003 286.4);
+  --muted: oklch(0.264 0.017 285.2);
+  /* text at 72%: #B3B3B6 */
+  --muted-foreground: oklch(0.768 0.004 286.3);
+  /* hover fill: white at 9% */
+  --accent: oklch(1 0 0 / 9%);
+  --accent-foreground: oklch(0.968 0.003 286.4);
+  --destructive: oklch(0.704 0.191 22.216);
+  /* text on a solid destructive fill (the destructive confirm pill, D22):
+   * near-black like the white primary pill's text (T-038). */
+  --destructive-foreground: oklch(0.152 0.009 285.3);
+
+  --border: oklch(1 0 0 / 8%);
+  --input: oklch(1 0 0 / 12%);
+  /* primary at 60% (D1) */
+  --ring: oklch(1 0 0 / 60%);
+
+  --chart-1: oklch(0.695 0.223 355.3);
+  --chart-2: oklch(0.612 0.229 291.4);
+  --chart-3: oklch(0.648 0.189 258.5);
+  --chart-4: oklch(0.75 0.167 50.5);
+  --chart-5: oklch(0.775 0.145 169.1);
+
+  --sidebar: oklch(0.189 0.01 285.4);
+  --sidebar-foreground: oklch(0.968 0.003 286.4);
+  --sidebar-primary: oklch(1 0 0);
+  --sidebar-primary-foreground: oklch(0.152 0.009 285.3);
+  --sidebar-accent: oklch(1 0 0 / 9%);
+  --sidebar-accent-foreground: oklch(0.968 0.003 286.4);
+  --sidebar-border: oklch(1 0 0 / 8%);
+  --sidebar-ring: oklch(1 0 0 / 60%);
+
+  /* App chrome (Decision D5). */
+  /* #1C1C20 = white 7% over the background, opaque so content never shows through. */
+  --chrome: oklch(0.228 0.008 285.8);
+  --chrome-foreground: oklch(0.968 0.003 286.4);
+  /* white 7% */
+  --fill-soft: oklch(1 0 0 / 7%);
+  /* white 12%: controls over imagery (`glass` utility) */
+  --glass: oklch(1 0 0 / 12%);
+  /* background at 55%: panels and badges over video and photos (`glass-dark`) */
+  --glass-dark: oklch(0.152 0.009 285.3 / 55%);
+  /* Text emphasis, four levels (D5, T-033):
+   * 1 focus    --foreground          100%  page titles, the main object, primary CTA
+   * 2 content  --content-foreground   88%  section headings, row and card titles
+   * 3 utility  --muted-foreground     72%  utility rows, labels, chips, tags
+   * 4 meta     --subtle-foreground    48%  meta lines, captions, inactive tabs */
+  /* text at 88% */
+  --content-foreground: oklch(0.968 0.003 286.4 / 88%);
+  /* text at 48% */
+  --subtle-foreground: oklch(0.968 0.003 286.4 / 48%);
+  /* white 14% */
+  --track: oklch(1 0 0 / 14%);
+  /* background at 60% */
+  --scrim: oklch(0.152 0.009 285.3 / 60%);
+  /* white 12%: the one outline on imagery (crests, covers, deck cards) */
+  --hairline: oklch(1 0 0 / 12%);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* The app behaves like a native one (PO 2026-12-04). `data-app-page` is on
+     the three page frames (AppScreen, PlayerFrame, AuthFrame), so Storybook
+     pages keep their scrollbar and selectable text.
+     - The page scrollbar shows only on long lists (`data-page-list`: Queue,
+       History, Continue listening), where it tells how far along you are.
+     - Nothing can be selected, dragged out or saved by a long press; text
+       fields work as usual. */
+  html:has([data-app-page]):not(:has([data-page-list])) {
+    scrollbar-width: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  html:has([data-app-page]) {
+    & body {
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
+    }
+    & :is(a, img) {
+      -webkit-user-drag: none;
+    }
+    & :is(input, textarea, [contenteditable="true"]) {
+      user-select: text;
+      -webkit-user-select: text;
+      -webkit-touch-callout: default;
+    }
+  }
+}
+
+/* CLI 4.23.0 colour expressions live in the theme, preserving their values. */
+:root {
+  --secondary-hover: color-mix(
+    in oklch,
+    var(--secondary),
+    var(--foreground) 5%
+  );
+  --muted-hover: color-mix(in oklch, var(--muted), var(--foreground) 5%);
+  --bubble-tinted: oklch(from var(--primary) 0.93 calc(c * 0.4) h);
+  --bubble-tinted-dark: oklch(from var(--primary) 0.3 calc(c * 0.4) h);
+  --bubble-tinted-hover: oklch(from var(--primary) 0.88 calc(c * 0.5) h);
+  --bubble-tinted-hover-dark: oklch(from var(--primary) 0.35 calc(c * 0.5) h);
+}
+@theme inline {
+  --color-secondary-hover: var(--secondary-hover);
+  --color-muted-hover: var(--muted-hover);
+  --color-bubble-tinted: var(--bubble-tinted);
+  --color-bubble-tinted-dark: var(--bubble-tinted-dark);
+  --color-bubble-tinted-hover: var(--bubble-tinted-hover);
+  --color-bubble-tinted-hover-dark: var(--bubble-tinted-hover-dark);
+}
+
+/* Safe areas and the bottom chrome (D6, D17; the numbers behind
+   shared/ui/appScreenChrome.ts).
+   --safe-top: installed on iOS, the system draws a soft blur ~25pt under the
+   status bar; keep headers clear of it (same rule as the Home hi-fi).
+   --safe-bottom: inner bottom padding of the flush tab bar, the
+   home-indicator inset minus 14px (the labels may sit over the indicator's
+   empty band), at least 8px.
+   --tabbar-h: the tab bar row (icons + labels), without the bottom inset. */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: max(calc(env(safe-area-inset-bottom, 0px) - 14px), 8px);
+  --tabbar-h: 52px;
+}
+@media (display-mode: standalone) {
+  :root {
+    --safe-top: calc(env(safe-area-inset-top, 0px) + 28px);
+    /* Installed on iOS, a page no taller than the screen gets a viewport
+       short by the status bar, with an empty strip at the bottom. A root as
+       tall as the whole screen makes iOS use all of it. */
+    min-height: 100vh;
+  }
+}
+
+/* iOS pushes the page up when a field gets focus, unless the field is
+   invisible at that moment. For a field that is already clear of the
+   keyboard: invisible for one frame, so the page stays where it is. */
+@utility focus-in-place {
+  & input:focus {
+    animation: focus-in-place 10ms;
+  }
+}
+@keyframes focus-in-place {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Edge fade (T-037; named `edge-fade` since T-047 so it no longer collides
+   with the `scrim` overlay colour): a surface colour fades to clear along an
+   ease-in-out-sine curve (9 stops) instead of 2–3 linear stops, so dark
+   gradients show no bands and no hard edge where the fade starts or ends.
+   It is the one recipe for every fade: top bars, the tab bar chrome, Shorts,
+   heroes, banners and sheet headers over art (D19).
+   `edge-fade` is solid at the top edge and clears towards the bottom; add
+   `edge-fade-b` for a fade that is solid at the bottom edge.
+   --edge-fade-max (default 100%) is the strongest alpha; --edge-fade-size
+   (default 100%) is how much of the element, from the clear end, the fade
+   takes (beyond it the colour is solid at --edge-fade-max);
+   --edge-fade-color (default the page background) is the colour, e.g.
+   `[--edge-fade-color:var(--popover)]` in a sheet. */
+@utility edge-fade {
+  --edge-fade-a: var(--edge-fade-max, 100%);
+  --edge-fade-s: var(--edge-fade-size, 100%);
+  --edge-fade-c: var(--edge-fade-color, var(--background));
+  background-image: linear-gradient(
+    var(--edge-fade-dir, to bottom),
+    color-mix(in oklab, var(--edge-fade-c) var(--edge-fade-a), transparent)
+      calc(100% - var(--edge-fade-s)),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.962),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.875),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.854),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.75),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.691),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.625),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.5),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.5),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.309),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.375),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.146),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.25),
+    color-mix(
+        in oklab,
+        var(--edge-fade-c) calc(var(--edge-fade-a) * 0.038),
+        transparent
+      )
+      calc(100% - var(--edge-fade-s) * 0.125),
+    transparent 100%
+  );
+}
+@utility edge-fade-b {
+  --edge-fade-dir: to top;
+}
+/* The same fade into a sheet's popover fill (art behind a sheet header). */
+@utility edge-fade-popover {
+  --edge-fade-color: var(--popover);
+}
+
+/* Soft edges for a sheet body that scrolls under a fixed header and above a
+   pinned footer (T-043). A mask, not a colour overlay: the content itself
+   fades to clear, so whatever is behind it (popover fill, header art) shows
+   through and no fill can mismatch into a line. Same ease-in-out-sine curve as
+   `edge-fade` (9 stops), so no bands. Scroll-driven: the top fade grows over the
+   first 32px of scroll (at the top the first row is fully visible) and the
+   bottom fade shrinks over the last 32px (the last row ends fully visible).
+   A body that does not overflow has no active scroll timeline, so both fades
+   stay at 0 and short sheets look exactly as before. Browsers without
+   scroll-driven animations keep plain edges. */
+@property --sheet-fade-top {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --sheet-fade-bottom {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@keyframes sheet-fade-top {
+  from {
+    --sheet-fade-top: 0px;
+  }
+  to {
+    --sheet-fade-top: 32px;
+  }
+}
+@keyframes sheet-fade-bottom {
+  from {
+    --sheet-fade-bottom: 32px;
+  }
+  to {
+    --sheet-fade-bottom: 0px;
+  }
+}
+@utility sheet-scroll-fade {
+  mask-image: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / 0) 0px,
+    rgb(0 0 0 / 0.038) calc(var(--sheet-fade-top) * 0.125),
+    rgb(0 0 0 / 0.146) calc(var(--sheet-fade-top) * 0.25),
+    rgb(0 0 0 / 0.309) calc(var(--sheet-fade-top) * 0.375),
+    rgb(0 0 0 / 0.5) calc(var(--sheet-fade-top) * 0.5),
+    rgb(0 0 0 / 0.691) calc(var(--sheet-fade-top) * 0.625),
+    rgb(0 0 0 / 0.854) calc(var(--sheet-fade-top) * 0.75),
+    rgb(0 0 0 / 0.962) calc(var(--sheet-fade-top) * 0.875),
+    rgb(0 0 0 / 1) var(--sheet-fade-top),
+    rgb(0 0 0 / 1) calc(100% - var(--sheet-fade-bottom)),
+    rgb(0 0 0 / 0.962) calc(100% - var(--sheet-fade-bottom) * 0.875),
+    rgb(0 0 0 / 0.854) calc(100% - var(--sheet-fade-bottom) * 0.75),
+    rgb(0 0 0 / 0.691) calc(100% - var(--sheet-fade-bottom) * 0.625),
+    rgb(0 0 0 / 0.5) calc(100% - var(--sheet-fade-bottom) * 0.5),
+    rgb(0 0 0 / 0.309) calc(100% - var(--sheet-fade-bottom) * 0.375),
+    rgb(0 0 0 / 0.146) calc(100% - var(--sheet-fade-bottom) * 0.25),
+    rgb(0 0 0 / 0.038) calc(100% - var(--sheet-fade-bottom) * 0.125),
+    rgb(0 0 0 / 0) 100%
+  );
+  @supports (animation-timeline: scroll()) {
+    animation:
+      sheet-fade-top linear both,
+      sheet-fade-bottom linear both;
+    animation-timeline: scroll(self), scroll(self);
+    animation-range:
+      0px 32px,
+      calc(100% - 32px) 100%;
+  }
+}
+
+/* ── Text emphasis (D25) as utilities ──
+ * The four levels as tone-* utilities, for the named text styles above. They
+ * are not named text-* on purpose: the class merge reads every unknown text-*
+ * class as a colour, so text-row-title next to a text-* colour would drop one
+ * of the two. */
+@utility tone-focus {
+  color: var(--foreground);
+}
+@utility tone-content {
+  color: var(--content-foreground);
+}
+@utility tone-utility {
+  color: var(--muted-foreground);
+}
+@utility tone-meta {
+  color: var(--subtle-foreground);
+}
+
+/* ── Glass (D28) ──
+ * One recipe for everything that floats over imagery: a token fill plus one
+ * blur (16px). `glass` = light glass (white 12%) for controls over imagery:
+ * back and more buttons on a hero, the play overlay, the Shorts top bar,
+ * banner badges, the auth glass button. `glass-dark` = background at 55% for
+ * panels and badges over video or photos that carry text: the Shorts island,
+ * duration and tile badges, the deck card, the dark circle behind a news ⋯. */
+@utility glass {
+  background-color: var(--glass);
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur));
+}
+@utility glass-dark {
+  background-color: var(--glass-dark);
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  backdrop-filter: blur(var(--glass-blur));
+}
+
+/* ── Press states (D7) ──
+ * Three kinds, from the hi-fi. Only the pressed look lives here; the motion
+ * comes from the element (Button and Toggle already animate every property,
+ * raw elements keep transition-transform).
+ * press-control: buttons, chips, tabs and icon buttons scale to 90%.
+ * press-card: cards and wide 48px buttons scale to 97.5%.
+ * press-row: list rows show a rounded soft highlight behind them (bleeding
+ *   10px past the text column, inset 2px vertically; a row that is its own
+ *   padded box sets --press-row-inset: 0); a row held for its long press
+ *   (data-press=holding) also shrinks slightly.
+ * Card and row presses ignore a press on a nested control (a ⋯ or a play
+ * button inside), except the stretched link or button that is the card's
+ * first child. An element with both a control and a card press (a wide glass
+ * button) takes the card scale. */
+@utility press-control {
+  &:active:not([class~="press-card"], [class~="press-row"]) {
+    scale: 0.9;
+  }
+}
+@utility press-card {
+  &:active:not(:has(:is(a, button):active)),
+  &:has(> :is(a, button):first-child:active),
+  &[data-press="fired"],
+  &[data-press="holding"] {
+    scale: 0.975;
+  }
+}
+@utility press-row {
+  position: relative;
+  isolation: isolate;
+  transition: scale 450ms ease-out;
+  &::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: var(--press-row-inset, 2px -10px);
+    border-radius: var(--press-row-radius, var(--radius-lg));
+    background-color: var(--fill-soft);
+    opacity: 0;
+    scale: 0.98;
+    pointer-events: none;
+    transition:
+      opacity 150ms,
+      scale 150ms;
+  }
+  &:active:not(:has(:is(a, button):active))::before,
+  &:has(> :is(a, button):first-child:active)::before,
+  &[data-press="fired"]::before,
+  &[data-press="holding"]::before {
+    opacity: 1;
+    scale: 1;
+  }
+  &[data-press="holding"] {
+    scale: 0.98;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &[data-press="holding"] {
+      scale: 1;
+    }
+  }
+}
+
+/* Launch → Welcome (D6): the mark and the name fly from the centre to the
+ * Welcome header while the stadium fades in behind them. */
+::view-transition-group(app-mark),
+::view-transition-group(app-name) {
+  animation-duration: 650ms;
+  animation-timing-function: cubic-bezier(0.6, 0, 0.1, 1);
+}
+::view-transition-group(app-name) {
+  animation-delay: 110ms;
+  animation-fill-mode: both;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 900ms;
+  animation-timing-function: ease-in-out;
+}

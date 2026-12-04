@@ -1,0 +1,1211 @@
+{
+  "profile": {
+    "name": "User Name",
+    "initials": "UN",
+    "email": "user@example.com",
+    "avatar": "/placeholder/person.svg"
+  },
+  "leagues": [
+    {
+      "id": "cpl",
+      "name": "League name 1",
+      "shortName": "League 1",
+      "logo": "/placeholder/logo.svg",
+      "badge": "Badge",
+      "context": "Context line"
+    },
+    {
+      "id": "cha",
+      "name": "League name 2",
+      "shortName": "League 2",
+      "logo": "/placeholder/logo.svg"
+    },
+    {
+      "id": "cil",
+      "name": "League name 3",
+      "shortName": "League 3",
+      "logo": "/placeholder/logo.svg",
+      "badge": "Badge",
+      "context": "Context line"
+    }
+  ],
+  "cities": [
+    {
+      "id": "harbor-city",
+      "name": "City 1",
+      "image": "/placeholder/cover.svg"
+    },
+    {
+      "id": "lakeview",
+      "name": "City 2",
+      "image": "/placeholder/cover.svg"
+    },
+    {
+      "id": "bay-city",
+      "name": "City 3",
+      "image": "/placeholder/cover.svg"
+    },
+    {
+      "id": "westport",
+      "name": "City 4",
+      "image": "/placeholder/cover.svg"
+    },
+    {
+      "id": "northgate",
+      "name": "City 5",
+      "image": "/placeholder/cover.svg"
+    }
+  ],
+  "categories": [
+    {
+      "id": "daily",
+      "name": "Topic 1",
+      "icon": "CalendarDots"
+    },
+    {
+      "id": "film",
+      "name": "Topic 2",
+      "icon": "FilmSlate"
+    },
+    {
+      "id": "draft",
+      "name": "Topic 3",
+      "icon": "ListNumbers",
+      "badge": "Badge",
+      "context": "Context line"
+    },
+    {
+      "id": "fantasy",
+      "name": "Topic 4",
+      "icon": "ChartLineUp",
+      "context": "Context line"
+    },
+    {
+      "id": "interviews",
+      "name": "Topic 5",
+      "icon": "Microphone"
+    }
+  ],
+  "teams": [
+    {
+      "id": "hawks",
+      "name": "Team name 1",
+      "shortName": "Team 1",
+      "leagueId": "cpl",
+      "cityId": "harbor-city",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "card": "/placeholder/cover.svg",
+      "background": "/placeholder/cover.svg",
+      "backgroundVideo": "/placeholder/video.mp4",
+      "backgroundPoster": "/placeholder/video.svg",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title", "Achievement 2", "Achievement 3"],
+      "followed": true,
+      "newCount": 2
+    },
+    {
+      "id": "bears",
+      "name": "Team name 2",
+      "shortName": "Team 2",
+      "leagueId": "cpl",
+      "cityId": "lakeview",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "card": "/placeholder/cover.svg",
+      "background": "/placeholder/cover.svg",
+      "backgroundVideo": "/placeholder/video.mp4",
+      "backgroundPoster": "/placeholder/video.svg",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title", "Achievement 2", "Achievement 3"],
+      "followed": true,
+      "newCount": 1
+    },
+    {
+      "id": "ravens",
+      "name": "Team name 3",
+      "shortName": "Team 3",
+      "leagueId": "cpl",
+      "cityId": "bay-city",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "card": "/placeholder/cover.svg",
+      "background": "/placeholder/cover.svg",
+      "backgroundVideo": "/placeholder/video.mp4",
+      "backgroundPoster": "/placeholder/video.svg",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title", "Achievement 2"],
+      "followed": true
+    },
+    {
+      "id": "wolves",
+      "name": "Team name 4",
+      "shortName": "Team 4",
+      "leagueId": "cpl",
+      "cityId": "westport",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "stags",
+      "name": "Team name 5",
+      "shortName": "Team 5",
+      "leagueId": "cpl",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "knights",
+      "name": "Team name 6",
+      "shortName": "Team 6",
+      "leagueId": "cpl",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "mustangs",
+      "name": "Team name 7",
+      "shortName": "Team 7",
+      "leagueId": "cpl",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "comets",
+      "name": "Team name 8",
+      "shortName": "Team 8",
+      "leagueId": "cpl",
+      "cityId": "northgate",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "tides",
+      "name": "Team name 9",
+      "shortName": "Team 9",
+      "leagueId": "cha",
+      "cityId": "harbor-city",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "background": "/placeholder/cover.svg",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title", "Achievement 2"],
+      "followed": false
+    },
+    {
+      "id": "sharks",
+      "name": "Team name 10",
+      "shortName": "Team 10",
+      "leagueId": "cil",
+      "cityId": "harbor-city",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "background": "/placeholder/cover.svg",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title", "Achievement 2"],
+      "followed": false
+    },
+    {
+      "id": "lynx",
+      "name": "Team name 11",
+      "shortName": "Team 11",
+      "leagueId": "cha",
+      "cityId": "lakeview",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    },
+    {
+      "id": "blizzard",
+      "name": "Team name 12",
+      "shortName": "Team 12",
+      "leagueId": "cil",
+      "cityId": "bay-city",
+      "logo": "/placeholder/logo.svg",
+      "monogram": "T",
+      "about": "Founded 2000. A short text about the team.",
+      "achievements": ["1 league title"],
+      "followed": false
+    }
+  ],
+  "hosts": [
+    {
+      "id": "mateo-torres",
+      "name": "Host 1",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["hawks-daily", "league-daily"]
+    },
+    {
+      "id": "dan-whitaker",
+      "name": "Host 2",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["hawks-film-room"]
+    },
+    {
+      "id": "theo-navarro",
+      "name": "Host 3",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["bears-today", "bears-locker-talk"]
+    },
+    {
+      "id": "nia-reed",
+      "name": "Host 4",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["ravens-weekly"]
+    },
+    {
+      "id": "elena-brooks",
+      "name": "Host 5",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["league-daily", "draft-board"]
+    },
+    {
+      "id": "sam-oconnell",
+      "name": "Host 6",
+      "role": "Host, show title",
+      "photo": "/placeholder/person.svg",
+      "bio": "A short text about the host.",
+      "showIds": ["fantasy-huddle", "draft-board"]
+    }
+  ],
+  "shows": [
+    {
+      "id": "hawks-daily",
+      "title": "Show title 1",
+      "teamId": "hawks",
+      "categoryId": "daily",
+      "hostIds": ["mateo-torres"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": true,
+      "descriptionMore": "The rest of the description, shown after More."
+    },
+    {
+      "id": "hawks-film-room",
+      "title": "Show title 2",
+      "teamId": "hawks",
+      "categoryId": "film",
+      "hostIds": ["dan-whitaker"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": false,
+      "followed": true,
+      "descriptionMore": "The rest of the description, shown after More."
+    },
+    {
+      "id": "bears-today",
+      "title": "Show title 3",
+      "teamId": "bears",
+      "categoryId": "daily",
+      "hostIds": ["theo-navarro"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": true,
+      "descriptionMore": "The rest of the description, shown after More."
+    },
+    {
+      "id": "bears-locker-talk",
+      "title": "Show title 4",
+      "teamId": "bears",
+      "categoryId": "interviews",
+      "hostIds": ["theo-navarro"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "ravens-weekly",
+      "title": "Show title 5",
+      "teamId": "ravens",
+      "categoryId": "daily",
+      "hostIds": ["nia-reed"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": true
+    },
+    {
+      "id": "league-daily",
+      "title": "Show title 6",
+      "leagueId": "cpl",
+      "categoryId": "daily",
+      "hostIds": ["elena-brooks", "mateo-torres"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": false,
+      "descriptionMore": "The rest of the description, shown after More."
+    },
+    {
+      "id": "draft-board",
+      "title": "Show title 7",
+      "leagueId": "cpl",
+      "categoryId": "draft",
+      "hostIds": ["elena-brooks", "sam-oconnell"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "fantasy-huddle",
+      "title": "Show title 8",
+      "leagueId": "cpl",
+      "categoryId": "fantasy",
+      "hostIds": ["sam-oconnell"],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": false,
+      "followed": false
+    },
+    {
+      "id": "tides-tip-off",
+      "title": "Show title 9",
+      "teamId": "tides",
+      "categoryId": "daily",
+      "hostIds": [],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": false
+    },
+    {
+      "id": "sharks-power-play",
+      "title": "Show title 10",
+      "teamId": "sharks",
+      "categoryId": "daily",
+      "hostIds": [],
+      "cover": "/placeholder/cover.svg",
+      "description": "A short description of the show.",
+      "daily": true,
+      "followed": false
+    }
+  ],
+  "episodes": [
+    {
+      "id": "e01",
+      "showId": "hawks-daily",
+      "title": "Episode title 1, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "24 min",
+      "durationSeconds": 1440,
+      "published": "Today",
+      "group": "today",
+      "audio": "/placeholder/audio.wav",
+      "progress": 35,
+      "timeLeft": "16 min left",
+      "tags": ["Trade rumors"],
+      "notes": [
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time."
+      ]
+    },
+    {
+      "id": "e02",
+      "showId": "bears-today",
+      "title": "Episode title 2, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "18 min",
+      "durationSeconds": 1080,
+      "published": "Today",
+      "group": "today",
+      "audio": "/placeholder/audio.wav",
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "e03",
+      "showId": "league-daily",
+      "title": "Episode title 3, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "31 min",
+      "durationSeconds": 1860,
+      "published": "Today",
+      "group": "today",
+      "audio": "/placeholder/audio.wav",
+      "tags": ["Game recap"],
+      "notes": [
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time."
+      ]
+    },
+    {
+      "id": "e04",
+      "showId": "ravens-weekly",
+      "title": "Episode title 4, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "15 min",
+      "durationSeconds": 900,
+      "published": "Today",
+      "group": "today",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": []
+    },
+    {
+      "id": "e05",
+      "showId": "hawks-film-room",
+      "title": "Episode title 5, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "42 min",
+      "durationSeconds": 2520,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "progress": 80,
+      "timeLeft": "8 min left",
+      "tags": [],
+      "notes": [
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time."
+      ]
+    },
+    {
+      "id": "e06",
+      "showId": "hawks-daily",
+      "title": "Episode title 6, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "27 min",
+      "durationSeconds": 1620,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e07",
+      "showId": "bears-today",
+      "title": "Episode title 7, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "21 min",
+      "durationSeconds": 1260,
+      "published": "Yesterday",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "progress": 55,
+      "timeLeft": "9 min left",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e08",
+      "showId": "bears-locker-talk",
+      "title": "Episode title 8, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "33 min",
+      "durationSeconds": 1980,
+      "published": "Nov 30",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "e09",
+      "showId": "ravens-weekly",
+      "title": "Episode title 9, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "38 min",
+      "durationSeconds": 2280,
+      "published": "Nov 29",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": []
+    },
+    {
+      "id": "e10",
+      "showId": "league-daily",
+      "title": "Episode title 10, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "27 min",
+      "durationSeconds": 1620,
+      "published": "Nov 29",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "e11",
+      "showId": "draft-board",
+      "title": "Episode title 11, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "45 min",
+      "durationSeconds": 2700,
+      "published": "Nov 28",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": [],
+      "notes": [
+        "Show notes of the episode, one paragraph at a time.",
+        "Show notes of the episode, one paragraph at a time."
+      ]
+    },
+    {
+      "id": "e12",
+      "showId": "fantasy-huddle",
+      "title": "Episode title 12, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "26 min",
+      "durationSeconds": 1560,
+      "published": "Nov 28",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": []
+    },
+    {
+      "id": "e13",
+      "showId": "hawks-film-room",
+      "title": "Episode title 13, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "36 min",
+      "durationSeconds": 2160,
+      "published": "Nov 27",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": []
+    },
+    {
+      "id": "e14",
+      "showId": "hawks-daily",
+      "title": "Episode title 14, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "22 min",
+      "durationSeconds": 1320,
+      "published": "Nov 26",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "progress": 20,
+      "timeLeft": "18 min left",
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "e15",
+      "showId": "ravens-weekly",
+      "title": "Episode title 15, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "29 min",
+      "durationSeconds": 1740,
+      "published": "Nov 25",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": []
+    },
+    {
+      "id": "e16",
+      "showId": "league-daily",
+      "title": "Episode title 16, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "24 min",
+      "durationSeconds": 1440,
+      "published": "Nov 24",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/cover.svg",
+      "tags": []
+    },
+    {
+      "id": "e17",
+      "showId": "tides-tip-off",
+      "title": "Episode title 17, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "19 min",
+      "durationSeconds": 1140,
+      "published": "Nov 24",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": []
+    },
+    {
+      "id": "e18",
+      "showId": "sharks-power-play",
+      "title": "Episode title 18, up to two lines long",
+      "description": "A short description of the episode.",
+      "duration": "23 min",
+      "durationSeconds": 1380,
+      "published": "Nov 23",
+      "group": "earlier",
+      "audio": "/placeholder/audio.wav",
+      "tags": []
+    }
+  ],
+  "news": [
+    {
+      "id": "n01",
+      "teamId": "hawks",
+      "headline": "News headline 1, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "1h ago",
+      "group": "today",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e01", "e06"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n02",
+      "teamId": "bears",
+      "headline": "News headline 2, up to three lines long",
+      "time": "2h ago",
+      "group": "today",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e02"],
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "n03",
+      "teamId": "ravens",
+      "headline": "News headline 3, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "Yesterday",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e04"],
+      "tags": []
+    },
+    {
+      "id": "n04",
+      "teamId": "bears",
+      "headline": "News headline 4, up to three lines long",
+      "time": "Yesterday",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e07"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n05",
+      "teamId": "hawks",
+      "headline": "News headline 5, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "Nov 30",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e05"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n06",
+      "teamId": "bears",
+      "headline": "News headline 6, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "Nov 29",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e02", "e08"],
+      "tags": ["Injuries"]
+    },
+    {
+      "id": "n07",
+      "teamId": "ravens",
+      "headline": "News headline 7, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "Nov 28",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e15"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n08",
+      "teamId": "hawks",
+      "headline": "News headline 8, up to three lines long",
+      "image": "/placeholder/cover.svg",
+      "time": "Nov 27",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e14"],
+      "tags": []
+    },
+    {
+      "id": "n09",
+      "teamId": "ravens",
+      "headline": "News headline 9, up to three lines long",
+      "time": "3h ago",
+      "group": "today",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e03"],
+      "tags": ["Game recap"]
+    },
+    {
+      "id": "n10",
+      "teamId": "hawks",
+      "headline": "News headline 10, up to three lines long",
+      "time": "5h ago",
+      "group": "today",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e01"],
+      "tags": ["Trade rumors"]
+    },
+    {
+      "id": "n11",
+      "teamId": "cpl",
+      "headline": "News headline 11, up to three lines long",
+      "time": "Nov 26",
+      "group": "earlier",
+      "body": [
+        "Text of the article, one paragraph at a time. It comes from the backend.",
+        "Text of the article, one paragraph at a time. It comes from the backend."
+      ],
+      "relatedEpisodeIds": ["e10"],
+      "tags": []
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s01",
+      "title": "Short title 1",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "show",
+        "id": "hawks-daily"
+      },
+      "teamId": "hawks",
+      "date": "Today",
+      "episodeId": "e01",
+      "isNew": true
+    },
+    {
+      "id": "s02",
+      "title": "Short title 2",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "team",
+        "id": "ravens"
+      },
+      "teamId": "ravens",
+      "date": "Today",
+      "isNew": true
+    },
+    {
+      "id": "s03",
+      "title": "Short title 3",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "team",
+        "id": "bears"
+      },
+      "teamId": "bears",
+      "date": "Yesterday",
+      "isNew": true
+    },
+    {
+      "id": "s04",
+      "title": "Short title 4",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "show",
+        "id": "bears-today"
+      },
+      "teamId": "bears",
+      "date": "Yesterday",
+      "episodeId": "e02",
+      "isNew": false
+    },
+    {
+      "id": "s05",
+      "title": "Short title 5",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "team",
+        "id": "hawks"
+      },
+      "teamId": "hawks",
+      "date": "2d ago",
+      "isNew": false
+    },
+    {
+      "id": "s06",
+      "title": "Short title 6",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "show",
+        "id": "hawks-film-room"
+      },
+      "teamId": "hawks",
+      "date": "3d ago",
+      "episodeId": "e05",
+      "isNew": false
+    },
+    {
+      "id": "s07",
+      "title": "Short title 7",
+      "video": "/placeholder/video.mp4",
+      "poster": "/placeholder/video.svg",
+      "source": {
+        "kind": "show",
+        "id": "ravens-weekly"
+      },
+      "teamId": "ravens",
+      "date": "4d ago",
+      "isNew": false
+    }
+  ],
+  "browse": {
+    "featured": {
+      "title": "Featured title",
+      "subtitle": "Featured subtitle",
+      "badge": "Badge",
+      "image": "/placeholder/cover.svg"
+    },
+    "showReasons": [
+      {
+        "id": "league-daily",
+        "reason": "Why this show is suggested"
+      },
+      {
+        "id": "bears-locker-talk",
+        "reason": "Why this show is suggested"
+      },
+      {
+        "id": "draft-board",
+        "reason": "Why this show is suggested"
+      },
+      {
+        "id": "fantasy-huddle",
+        "reason": "Why this show is suggested"
+      }
+    ],
+    "teamReasons": [
+      {
+        "id": "hawks",
+        "reason": "Why this team is suggested"
+      },
+      {
+        "id": "bears",
+        "reason": "Why this team is suggested"
+      },
+      {
+        "id": "ravens",
+        "reason": "Why this team is suggested"
+      },
+      {
+        "id": "tides",
+        "reason": "Why this team is suggested"
+      }
+    ]
+  },
+  "search": {
+    "examples": {
+      "name": "team",
+      "city": "city",
+      "abbreviation": "TN1"
+    },
+    "recent": [
+      {
+        "id": "recent-1",
+        "query": "Team name 1",
+        "label": "Team · League name 1",
+        "image": "/placeholder/logo.svg",
+        "monogram": "T",
+        "kind": "team"
+      },
+      {
+        "id": "recent-2",
+        "query": "Show title 2",
+        "label": "Show · Team 1",
+        "image": "/placeholder/cover.svg",
+        "monogram": "S",
+        "kind": "show"
+      },
+      {
+        "id": "recent-3",
+        "query": "Host 1",
+        "label": "Host · Show title 1",
+        "image": "/placeholder/person.svg",
+        "monogram": "H",
+        "kind": "host"
+      }
+    ]
+  },
+  "playoff": {
+    "title": "Team 1 vs Team 2",
+    "badge": "Game label",
+    "series": "Series score"
+  },
+  "onboarding": {
+    "leagues": [
+      {
+        "id": "cpl",
+        "name": "League name 1",
+        "sport": "Football",
+        "teamCount": 8
+      },
+      {
+        "id": "mhl",
+        "name": "League name 2",
+        "sport": "Basketball",
+        "teamCount": 4
+      },
+      {
+        "id": "sbl",
+        "name": "League name 3",
+        "sport": "Baseball",
+        "teamCount": 4
+      },
+      {
+        "id": "nil",
+        "name": "League name 4",
+        "sport": "Hockey",
+        "teamCount": 4
+      },
+      {
+        "id": "cgc",
+        "name": "League name 5",
+        "sport": "College",
+        "teamCount": 4
+      },
+      {
+        "id": "csl",
+        "name": "League name 6",
+        "sport": "Soccer",
+        "teamCount": 4
+      }
+    ],
+    "clubs": [
+      {
+        "id": "club-1",
+        "name": "Team name 13",
+        "shortName": "Team 13",
+        "leagueId": "mhl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-2",
+        "name": "Team name 14",
+        "shortName": "Team 14",
+        "leagueId": "mhl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-3",
+        "name": "Team name 15",
+        "shortName": "Team 15",
+        "leagueId": "mhl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-4",
+        "name": "Team name 16",
+        "shortName": "Team 16",
+        "leagueId": "mhl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-5",
+        "name": "Team name 17",
+        "shortName": "Team 17",
+        "leagueId": "sbl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-6",
+        "name": "Team name 18",
+        "shortName": "Team 18",
+        "leagueId": "sbl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-7",
+        "name": "Team name 19",
+        "shortName": "Team 19",
+        "leagueId": "sbl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-8",
+        "name": "Team name 20",
+        "shortName": "Team 20",
+        "leagueId": "sbl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-9",
+        "name": "Team name 21",
+        "shortName": "Team 21",
+        "leagueId": "nil",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-10",
+        "name": "Team name 22",
+        "shortName": "Team 22",
+        "leagueId": "nil",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-11",
+        "name": "Team name 23",
+        "shortName": "Team 23",
+        "leagueId": "nil",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-12",
+        "name": "Team name 24",
+        "shortName": "Team 24",
+        "leagueId": "nil",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-13",
+        "name": "Team name 25",
+        "shortName": "Team 25",
+        "leagueId": "cgc",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-14",
+        "name": "Team name 26",
+        "shortName": "Team 26",
+        "leagueId": "cgc",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-15",
+        "name": "Team name 27",
+        "shortName": "Team 27",
+        "leagueId": "cgc",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-16",
+        "name": "Team name 28",
+        "shortName": "Team 28",
+        "leagueId": "cgc",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-17",
+        "name": "Team name 29",
+        "shortName": "Team 29",
+        "leagueId": "csl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-18",
+        "name": "Team name 30",
+        "shortName": "Team 30",
+        "leagueId": "csl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-19",
+        "name": "Team name 31",
+        "shortName": "Team 31",
+        "leagueId": "csl",
+        "logo": "/placeholder/logo.svg"
+      },
+      {
+        "id": "club-20",
+        "name": "Team name 32",
+        "shortName": "Team 32",
+        "leagueId": "csl",
+        "logo": "/placeholder/logo.svg"
+      }
+    ],
+    "covers": {
+      "cpl": ["/placeholder/cover.svg"],
+      "mhl": ["/placeholder/cover.svg"],
+      "sbl": ["/placeholder/cover.svg"],
+      "nil": ["/placeholder/cover.svg"],
+      "cgc": ["/placeholder/cover.svg"],
+      "csl": ["/placeholder/cover.svg"]
+    }
+  }
+}

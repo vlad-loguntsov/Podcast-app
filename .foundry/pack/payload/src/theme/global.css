@@ -1,0 +1,15 @@
+/* Import brand fonts here and set the page font and background below. */
+/* Brand fonts. Add font imports above this block. */
+:root {
+  /* --foundry-page-font: var(--font-sans); */
+  /* --foundry-heading-font: var(--foundry-page-font); */
+}
+
+html body {
+  font-family: var(--foundry-page-font, var(--font-sans));
+  background-color: var(--background);
+}
+
+html body :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--foundry-heading-font, inherit);
+}

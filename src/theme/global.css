@@ -1,0 +1,20 @@
+/* Import brand fonts here and set the page font and background below. */
+/* Brand D3: Instrument Sans for text and headings (variable, 400–700).
+ * Self-hosted from the npm package; no runtime font requests. */
+@import "@fontsource-variable/instrument-sans";
+/* Brand fonts. Add font imports above this block. */
+:root {
+  --foundry-page-font: "Instrument Sans Variable", var(--font-sans);
+  /* --foundry-heading-font: var(--foundry-page-font); */
+}
+
+html body {
+  font-family: var(--foundry-page-font, var(--font-sans));
+  /* Brand D3: tabular figures so times, counts and scores line up. */
+  font-variant-numeric: tabular-nums;
+  background-color: var(--background);
+}
+
+html body :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--foundry-heading-font, inherit);
+}
