@@ -18,8 +18,8 @@
     />
     <meta name="apple-mobile-web-app-title" content="Podcast App" />
     <title>Podcast App</title>
-    <script type="module" crossorigin src="/Podcast-app/assets/index-BqxMZQdO.js"></script>
-    <link rel="stylesheet" crossorigin href="/Podcast-app/assets/index-ppXSxdLR.css">
+    <script type="module" crossorigin src="/Podcast-app/assets/index-L_7DsC9l.js"></script>
+    <link rel="stylesheet" crossorigin href="/Podcast-app/assets/index-B80xdVFT.css">
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/Podcast-app/assets/instrument-sans-latin-wght-normal-BbzFLZTg.woff2" />
   </head>
   <body>
@@ -44,6 +44,10 @@
   }
   #install-app:active {
     transform: scale(0.97);
+  }
+  /* The admin panel uses the whole window. */
+  body:has([data-admin]) #install-app {
+    display: none;
   }
   @media (max-width: 799px), (display-mode: standalone) {
     #install-app {
