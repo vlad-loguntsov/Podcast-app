@@ -6,7 +6,7 @@ import { Heading, Text } from "@/shared/ui/typography";
 import { AuthFrame } from "./AuthFrame";
 import { AuthTopBar } from "./AuthTopBar";
 import { CheckInboxPanel } from "./CheckInboxPanel";
-import { FormAlert } from "./FormAlert";
+import { FormAlert } from "@/shared/ui/FormAlert";
 import { InboxSheet } from "./InboxSheet";
 import { useForgotPasswordScreen } from "./useForgotPasswordScreen";
 import { useForgotPasswordScreenData } from "./useForgotPasswordScreenData";

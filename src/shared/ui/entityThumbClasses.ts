@@ -31,9 +31,9 @@ export const entityThumbSizeClass: Record<EntityThumbSize, string> = {
   tag: "size-4",
   chip: "size-[22px]",
   xs: "size-7",
-  sm: "size-10",
+  sm: "size-10 compact:size-7",
   md: "size-12",
-  lg: "size-16",
+  lg: "size-16 compact:size-10",
   xl: "size-20",
 };
 

@@ -10,7 +10,7 @@ import {
 import { Spinner } from "@/components/ui/spinner";
 import { Text } from "@/shared/ui/typography";
 import { AuthFrame } from "./AuthFrame";
-import { FormAlert } from "./FormAlert";
+import { FormAlert } from "@/shared/ui/FormAlert";
 import { useProviderPromptScreen } from "./useProviderPromptScreen";
 import { useProviderPromptScreenData } from "./useProviderPromptScreenData";
 

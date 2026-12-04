@@ -1207,5 +1207,1938 @@
       "cgc": ["/placeholder/cover.svg"],
       "csl": ["/placeholder/cover.svg"]
     }
+  },
+  "admin": {
+    "account": {
+      "name": "Admin Name",
+      "initials": "AN",
+      "email": "admin@example.com"
+    },
+    "users": [
+      {
+        "id": "user-1",
+        "uid": "48291730",
+        "name": "User Name 1",
+        "email": "user1@example.com",
+        "avatar": "/placeholder/person.svg",
+        "joined": "Sep 14, 2026",
+        "lastActive": "2 min ago",
+        "signsInWith": "Google",
+        "follows": {
+          "teams": 3,
+          "shows": 4
+        },
+        "activity": [
+          {
+            "label": "Today",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:12 AM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:50 AM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:47 AM"
+              }
+            ]
+          },
+          {
+            "label": "Yesterday",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:30 PM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:02 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:05 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:40 PM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:12 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:08 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:39 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:58 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:55 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:50 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:43 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:18 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:22 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:12 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:49 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:21 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:38 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:38 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 2
+      },
+      {
+        "id": "user-2",
+        "uid": "48394677",
+        "name": "User Name 2",
+        "email": "user2@example.com",
+        "joined": "Nov 2, 2026",
+        "lastActive": "1h ago",
+        "signsInWith": "Email",
+        "follows": {
+          "teams": 2,
+          "shows": 2
+        },
+        "activity": [
+          {
+            "label": "Today",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:31 AM",
+                "violation": "shared"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:26 AM",
+                "violation": "shared"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:20 AM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:18 AM"
+              }
+            ]
+          },
+          {
+            "label": "Yesterday",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:04 PM",
+                "violation": "shared"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:01 PM",
+                "violation": "shared"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:58 PM",
+                "violation": "shared"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:35 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:13 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:56 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:45 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:00 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:48 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:15 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:15 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "time": "9:41 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:15 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:26 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:51 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:59 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:37 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:00 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:59 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:41 PM"
+              }
+            ]
+          }
+        ],
+        "devices": 14,
+        "violations": [
+          {
+            "id": "shared",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Today"
+          }
+        ]
+      },
+      {
+        "id": "user-3",
+        "uid": "48497624",
+        "name": "User Name 3",
+        "email": "user3@example.com",
+        "joined": "Jul 3, 2026",
+        "lastActive": "3h ago",
+        "signsInWith": "Apple",
+        "follows": {
+          "teams": 4,
+          "shows": 6
+        },
+        "activity": [
+          {
+            "label": "Today",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:55 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:21 AM"
+              }
+            ]
+          },
+          {
+            "label": "Yesterday",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:48 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:38 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:55 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:52 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:42 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:50 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:10 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:50 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:14 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:13 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:42 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:28 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:50 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:24 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:47 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:14 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:29 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:12 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:22 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:07 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:08 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:21 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 1
+      },
+      {
+        "id": "user-4",
+        "uid": "48600571",
+        "name": "User Name 4",
+        "email": "user4@example.com",
+        "joined": "Aug 21, 2026",
+        "lastActive": "Yesterday",
+        "signsInWith": "Google",
+        "follows": {
+          "teams": 1,
+          "shows": 3
+        },
+        "activity": [
+          {
+            "label": "Yesterday",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:02 PM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:20 PM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:55 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:56 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:41 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:35 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:14 PM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:33 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:29 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:47 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:54 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:31 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:19 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:28 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:16 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:46 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 27",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:13 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:30 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:02 PM"
+              }
+            ]
+          }
+        ],
+        "devices": 2
+      },
+      {
+        "id": "user-5",
+        "uid": "48703518",
+        "name": "User Name 5",
+        "email": "user5@example.com",
+        "joined": "Nov 19, 2026",
+        "lastActive": "Yesterday",
+        "signsInWith": "Email",
+        "follows": {
+          "teams": 0,
+          "shows": 1
+        },
+        "activity": [
+          {
+            "label": "Yesterday",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:20 PM",
+                "violation": "plays"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:20 PM",
+                "violation": "plays"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:14 PM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:10 PM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:20 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:38 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:39 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:40 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:16 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:45 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:26 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:32 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:02 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:29 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:51 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:10 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:08 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:06 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:22 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 27",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:58 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:41 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 19",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "time": "4:26 PM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:22 PM"
+              }
+            ]
+          }
+        ],
+        "devices": 1,
+        "violations": [
+          {
+            "id": "plays",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Yesterday"
+          }
+        ]
+      },
+      {
+        "id": "user-6",
+        "uid": "48806465",
+        "name": "User Name 6",
+        "email": "user6@example.com",
+        "joined": "Oct 11, 2026",
+        "lastActive": "Dec 2",
+        "signsInWith": "Apple",
+        "follows": {
+          "teams": 2,
+          "shows": 3
+        },
+        "activity": [
+          {
+            "label": "Dec 2",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:51 AM",
+                "violation": "logo-2",
+                "picture": "/placeholder/person.svg"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:44 AM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:09 AM"
+              }
+            ]
+          },
+          {
+            "label": "Dec 1",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:02 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:57 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:36 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:49 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:51 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:40 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:55 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:07 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:09 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 27",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:08 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:17 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:32 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:08 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 26",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:52 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:09 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 20",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:12 PM",
+                "violation": "logo-1",
+                "picture": "/placeholder/person.svg"
+              }
+            ]
+          }
+        ],
+        "devices": 3,
+        "violations": [
+          {
+            "id": "logo-2",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Dec 2",
+            "picture": "/placeholder/person.svg"
+          },
+          {
+            "id": "logo-1",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Nov 20",
+            "picture": "/placeholder/person.svg"
+          }
+        ]
+      },
+      {
+        "id": "user-7",
+        "uid": "48909412",
+        "name": "User Name 7",
+        "email": "user7@example.com",
+        "joined": "Oct 8, 2026",
+        "lastActive": "Nov 30",
+        "signsInWith": "Email",
+        "follows": {
+          "teams": 1,
+          "shows": 0
+        },
+        "blocked": {
+          "date": "Nov 30",
+          "by": "Admin Name",
+          "reason": "Reason text."
+        },
+        "activity": [
+          {
+            "label": "Nov 30",
+            "events": [
+              {
+                "type": "admin",
+                "action": "Action",
+                "time": "4:20 PM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:02 PM",
+                "violation": "logo-1",
+                "picture": "/placeholder/person.svg"
+              }
+            ]
+          },
+          {
+            "label": "Nov 29",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:27 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:54 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:53 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:21 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:16 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 27",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:58 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:02 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:16 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 26",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:31 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:11 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:01 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:20 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 24",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:42 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:33 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:35 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 22",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:37 PM"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:30 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 1,
+        "violations": [
+          {
+            "id": "logo-1",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Nov 30",
+            "picture": "/placeholder/person.svg"
+          }
+        ]
+      },
+      {
+        "id": "user-8",
+        "uid": "49012359",
+        "name": "User Name 8",
+        "email": "user8@example.com",
+        "joined": "Oct 30, 2026",
+        "lastActive": "Nov 28",
+        "signsInWith": "Google",
+        "follows": {
+          "teams": 1,
+          "shows": 2
+        },
+        "activity": [
+          {
+            "label": "Nov 28",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:26 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 27",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:33 AM"
+              },
+              {
+                "type": "follows",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:15 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 26",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:02 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:07 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:06 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 24",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:45 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:01 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:47 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 22",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:45 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:43 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:02 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 20",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:38 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:36 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:56 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 19",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:32 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:24 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:04 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 2
+      },
+      {
+        "id": "user-9",
+        "uid": "49115306",
+        "name": "User Name 9",
+        "email": "user9@example.com",
+        "joined": "Jun 18, 2026",
+        "lastActive": "Nov 26",
+        "signsInWith": "Apple",
+        "follows": {
+          "teams": 3,
+          "shows": 5
+        },
+        "activity": [
+          {
+            "label": "Nov 26",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:08 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:20 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 24",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:56 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:05 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 22",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:18 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:04 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 20",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:46 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:17 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:48 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 19",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:29 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:27 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:56 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 17",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "6:32 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:41 AM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:05 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 16",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:17 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:06 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:08 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 2
+      },
+      {
+        "id": "user-10",
+        "uid": "49218253",
+        "name": "User Name 10",
+        "email": "user10@example.com",
+        "joined": "Nov 24, 2026",
+        "lastActive": "Nov 24",
+        "signsInWith": "Email",
+        "follows": {
+          "teams": 0,
+          "shows": 0
+        },
+        "activity": [
+          {
+            "label": "Nov 24",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:51 PM"
+              }
+            ]
+          }
+        ],
+        "devices": 1
+      },
+      {
+        "id": "user-11",
+        "uid": "49321200",
+        "name": "User Name 11",
+        "email": "user11@example.com",
+        "joined": "May 9, 2026",
+        "lastActive": "Nov 17",
+        "signsInWith": "Google",
+        "follows": {
+          "teams": 2,
+          "shows": 1
+        },
+        "blocked": {
+          "date": "Nov 17",
+          "by": "Admin Name",
+          "reason": "Reason text."
+        },
+        "activity": [
+          {
+            "label": "Nov 17",
+            "events": [
+              {
+                "type": "admin",
+                "action": "Action",
+                "time": "10:12 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 16",
+            "events": [
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:58 PM",
+                "violation": "shared"
+              },
+              {
+                "type": "account",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "11:49 PM",
+                "violation": "shared"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:41 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "5:30 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 14",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "7:59 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:26 PM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 9",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "10:29 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "4:01 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "12:27 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:08 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 6",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:17 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "2:09 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "1:20 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:04 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 9,
+        "violations": [
+          {
+            "id": "shared",
+            "title": "Violation",
+            "detail": "What happened",
+            "date": "Nov 16"
+          }
+        ]
+      },
+      {
+        "id": "user-12",
+        "uid": "49424147",
+        "name": "User Name 12",
+        "email": "user12@example.com",
+        "joined": "Apr 27, 2026",
+        "lastActive": "Nov 9",
+        "signsInWith": "Email",
+        "follows": {
+          "teams": 1,
+          "shows": 2
+        },
+        "activity": [
+          {
+            "label": "Nov 9",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:33 AM"
+              }
+            ]
+          },
+          {
+            "label": "Nov 6",
+            "events": [
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "9:29 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "3:11 PM"
+              },
+              {
+                "type": "listening",
+                "action": "Action",
+                "target": "Object of the action",
+                "time": "8:36 AM"
+              }
+            ]
+          }
+        ],
+        "devices": 1
+      }
+    ]
   }
 }

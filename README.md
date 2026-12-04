@@ -38,10 +38,19 @@ The default role is **Designer**. Front-end developers set their local role with
 <!-- foundry:built:start -->
 ## What's built
 
+### Admin
+
+| Screen or view | URL | Purpose | Design note |
+|---|---|---|---|
+| Admin sign in | `/admin` | Company admins sign in here to look after the app's users (E6-3). It's separate from the fan sign-in. | Draft |
+| Block User Dialog | Opens from `/admin/users` | An admin confirms blocking a user and writes down why. | Draft |
+| Users | `/admin/users` | Admins find a user, see what they did in the app, and block or unblock them (E6-3). It's a web page for a computer that also works on a tablet and a phone. | Draft |
+
 ### Auth
 
 | Screen or view | URL | Purpose | Design note |
 |---|---|---|---|
+| Your account is blocked | `/account-blocked` | Tells a fan that an admin blocked their account (E6-3) and how to dispute it. | Draft |
 | Change Email Sheet | Opens from `/verify-email` | Fix the email address on Verify email (E1-4) without going back through the sign-up form. | Approved 2026-12-03 |
 | Forgot password | `/forgot-password` | Users who forgot the password request a reset link (E1-10). | Approved 2026-12-03 |
 | Inbox Sheet | Opens from `/forgot-password`, `/verify-email` | A simulated email app (PD-28) so the links in the verification and password reset emails can be clicked in the prototype. | Approved 2026-12-03 |

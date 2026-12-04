@@ -9,7 +9,7 @@ Status: approved 2026-12-03 · adab4677e384
 - **Flow:** Auth
 - **Role:** logged-out
 - **Opened from:** ForgotPasswordScreen (navigate); ResetPasswordScreen (navigate); SignUpScreen (link)
-- **Exits:** ForgotPasswordScreen (link to `/forgot-password`); HomeScreen (navigate to `/home`); SignUpScreen (link to `/sign-up`); a computed address (navigate)
+- **Exits:** ForgotPasswordScreen (link to `/forgot-password`); SignUpScreen (link to `/sign-up`); a computed address (navigate)
 - **States:** default, filled, wrongPassword, loading, error
 - **Data:** `useSignInScreenData()` (inferred return type)
 - **Custom components:** none
@@ -23,7 +23,7 @@ Returning email users sign in (E1-7) or start a password reset (E1-10). Apple an
 
 - Reached only from the email screen (`/sign-up`, "Already have an account? Sign in"), and from Forgot password and Reset password on the way back.
 - PO decision 2026-12-03: Sign in is email and password only. The Apple and Google buttons and the "or" divider are removed; those fans use Welcome.
-- Email and Password (show/hide). Sign in is enabled when the email looks valid and the password is not empty; submit shows "Signing in…", then → `/home`.
+- Email and Password (show/hide). Sign in is enabled when the email looks valid and the password is not empty; submit shows "Signing in…", then → `/home`. A blocked account → `/account-blocked`.
 - Forgot password? → `/forgot-password`.
 - PO decision 2026-12-03: "New here? Create account" → `/sign-up` (the email sign-up form), not Welcome.
 - `wrongPassword`: "Wrong email or password. Try again or reset your password." under the password; typing clears it. `error`: "Couldn't sign you in" banner. `loading`: submitting. `filled`: review state.

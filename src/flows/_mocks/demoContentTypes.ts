@@ -14,6 +14,45 @@ import type {
   UserProfile,
 } from "./catalogTypes";
 
+/** Something a user or an admin did; `target` is what it was done to. */
+export type AdminUserEvent = {
+  type: "listening" | "follows" | "account" | "admin";
+  action: string;
+  target?: string;
+  time: string;
+  /** Id of the violation this event is part of. */
+  violation?: string;
+  /** The profile picture that was set. */
+  picture?: string;
+};
+
+export type AdminUser = {
+  id: string;
+  /** The account number: stays when the name or email changes. */
+  uid: string;
+  name: string;
+  email: string;
+  avatar?: string;
+  joined: string;
+  lastActive: string;
+  signsInWith: string;
+  /** Devices used in the last week. */
+  devices: number;
+  follows: { teams: number; shows: number };
+  /** What the system noticed. Gone after an admin marks it as reviewed. */
+  violations?: {
+    id: string;
+    title: string;
+    detail: string;
+    date: string;
+    picture?: string;
+  }[];
+  /** Set while the user is blocked. */
+  blocked?: { date: string; by: string; reason: string };
+  /** By day, newest first. */
+  activity: { label: string; events: AdminUserEvent[] }[];
+};
+
 export type DemoContent = {
   profile: UserProfile & { avatar: string };
   leagues: League[];
@@ -62,5 +101,10 @@ export type DemoContent = {
     }[];
     /** Covers of the clubs without their own art, by league. */
     covers: Record<string, string[]>;
+  };
+  /** The admin panel: the signed-in admin and the app's users (E6-3). */
+  admin: {
+    account: { name: string; initials: string; email: string };
+    users: AdminUser[];
   };
 };

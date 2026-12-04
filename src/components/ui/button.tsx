@@ -59,7 +59,7 @@ const buttonVariants = cva(
         // Top bar Back, ⋯, close and mute (D11): 40px circle, 22px icon.
         bar: "size-10 [&_svg:not([class*='size-'])]:size-[22px]",
         // The 48px primary (sheets, auth, onboarding): card press, D7.
-        cta: "h-12 gap-2 px-5 press-card has-data-[icon=inline-end]:pr-4 has-data-[icon=inline-start]:pl-4",
+        cta: "h-12 gap-2 px-5 press-card compact:h-8 compact:px-3.5 has-data-[icon=inline-end]:pr-4 has-data-[icon=inline-start]:pl-4",
         // The episode page's Play pill (D8, PO-approved): 16/24 semibold label.
         play: "gap-0 text-base font-semibold press-control",
         // Playback rows: the 76px Play circle, 32px icon. `data-expanded`

@@ -43,7 +43,7 @@ export function PasswordField({
           value={value}
           onChange={onChange}
           aria-invalid={error ? true : undefined}
-          className="px-4"
+          className="px-4 compact:px-2.5"
         />
         <InputGroupAddon align="inline-end">
           <InputGroupButton

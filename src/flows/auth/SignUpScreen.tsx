@@ -12,7 +12,7 @@ import { Spinner } from "@/components/ui/spinner";
 import { Heading, Text } from "@/shared/ui/typography";
 import { AuthFrame } from "./AuthFrame";
 import { AuthTopBar } from "./AuthTopBar";
-import { FormAlert } from "./FormAlert";
+import { FormAlert } from "@/shared/ui/FormAlert";
 import { LegalSheet } from "./LegalSheet";
 import { PasswordField } from "@/shared/ui/PasswordField";
 import { useSignUpScreen } from "./useSignUpScreen";

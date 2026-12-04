@@ -8,7 +8,7 @@ Status: approved 2026-12-03 · 94e16ec09467
 - **Route:** `/welcome`
 - **Flow:** Auth
 - **Role:** unregistered
-- **Opened from:** LaunchScreen (navigate); SettingsScreen (navigate); VerifyEmailSuccessScreen (navigate)
+- **Opened from:** AccountBlockedScreen (link); LaunchScreen (navigate); SettingsScreen (navigate); VerifyEmailSuccessScreen (navigate)
 - **Exits:** LegalScreen (link to `/legal/privacy`); LegalScreen (link to `/legal/terms`); ProviderPromptScreen (link to `/welcome/apple`); ProviderPromptScreen (link to `/welcome/google`); SignUpScreen (link to `/sign-up`)
 - **States:** default, noVideo
 - **Data:** `useWelcomeScreenData()` (inferred return type)

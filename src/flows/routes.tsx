@@ -12,6 +12,9 @@
 // TanStack's `$id` — don't write `$id` here.
 
 import type { ComponentType } from "react";
+import { adminSignInMocks, usersMocks } from "./_mocks/admin";
+import AdminSignInScreen from "./admin/AdminSignInScreen";
+import UsersScreen from "./admin/UsersScreen";
 import { shortsMocks } from "./_mocks/shorts";
 import ShortsScreen from "./shorts/ShortsScreen";
 import {
@@ -41,6 +44,7 @@ import HostScreen from "./content/HostScreen";
 import NewsScreen from "./content/NewsScreen";
 import ShowScreen from "./content/ShowScreen";
 import TeamScreen from "./content/TeamScreen";
+import AccountBlockedScreen from "./auth/AccountBlockedScreen";
 import ForgotPasswordScreen from "./auth/ForgotPasswordScreen";
 import LaunchScreen from "./auth/LaunchScreen";
 import LegalScreen from "./auth/LegalScreen";
@@ -53,6 +57,7 @@ import VerifyEmailScreen from "./auth/VerifyEmailScreen";
 import VerifyEmailSuccessScreen from "./auth/VerifyEmailSuccessScreen";
 import WelcomeScreen from "./auth/WelcomeScreen";
 import {
+  accountBlockedMocks,
   forgotPasswordMocks,
   launchMocks,
   linkExpiredMocks,
@@ -121,6 +126,29 @@ export const routes: FlowRoute[] = [
   //   ],
   // },
 
+  // Admin web panel (E6-3): responsive desktop, not the phone app
+  {
+    path: "admin",
+    component: AdminSignInScreen,
+    meta: {
+      role: "admin",
+      flow: "Admin",
+      label: "Admin sign in",
+      previewStates: Object.keys(adminSignInMocks),
+    },
+    children: [
+      {
+        path: "users",
+        component: UsersScreen,
+        meta: {
+          role: "admin",
+          flow: "Admin",
+          label: "Users",
+          previewStates: Object.keys(usersMocks),
+        },
+      },
+    ],
+  },
   // Shorts (T-013)
   {
     path: "shorts",
@@ -397,6 +425,16 @@ export const routes: FlowRoute[] = [
         },
       },
     ],
+  },
+  {
+    path: "account-blocked",
+    component: AccountBlockedScreen,
+    meta: {
+      role: "logged-out",
+      flow: "Auth",
+      label: "Your account is blocked",
+      previewStates: Object.keys(accountBlockedMocks),
+    },
   },
   {
     path: "sign-in",

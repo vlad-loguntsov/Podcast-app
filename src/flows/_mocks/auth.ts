@@ -199,6 +199,11 @@ export const linkExpiredMocks = {
   error: { status: "error" },
 } satisfies Record<string, LinkExpiredMock>;
 
+/** Your account is blocked: a fixed page, so it has one state. */
+export const accountBlockedMocks = {
+  default: { supportEmail: "support@example.com" },
+};
+
 // Simulated inbox ─────────────────────────────────────────────────────────
 
 export type InboxMessage = {

@@ -21,7 +21,7 @@ export function SearchField({
 }: SearchFieldProps) {
   return (
     <InputGroup variant="search">
-      <InputGroupAddon className="pl-3.5 text-subtle-foreground [&>svg:not([class*='size-'])]:size-5">
+      <InputGroupAddon className="pl-3.5 text-subtle-foreground [&>svg:not([class*='size-'])]:size-5 compact:pl-2.5 compact:[&>svg:not([class*='size-'])]:size-4">
         <MagnifyingGlassIcon weight="bold" />
       </InputGroupAddon>
       <InputGroupInput

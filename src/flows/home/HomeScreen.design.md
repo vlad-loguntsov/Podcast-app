@@ -8,7 +8,7 @@ Status: approved 2026-12-03 · 1c2fc16209b5
 - **Route:** `/home`
 - **Flow:** Home
 - **Role:** logged-in
-- **Opened from:** BrowseScreen (navigate); OnboardingScreen (navigate); PlayerScreen (navigate); ResetPasswordScreen (navigate); SettingsScreen (navigate); SignInScreen (navigate)
+- **Opened from:** BrowseScreen (navigate); OnboardingScreen (navigate); PlayerScreen (navigate); ResetPasswordScreen (navigate); SettingsScreen (navigate)
 - **Exits:** EpisodeActionsSheet (opens it); EpisodeScreen (link to `/episodes/${…}`); NewsActionsSheet (opens it); NewsScreen (link to `/news/${…}`); PlayerScreen (link to `/player`); PlayerScreen (navigate to `/player`); PreferencesScreen (navigate to `/settings/preferences`); QueueScreen (navigate to `/player/queue`); ShortsScreen (link to `/shorts/${…}`); ShowScreen (navigate to `/shows/${…}`); StreakSheet (opens it); TeamScreen (link to `/teams/${…}`); TeamScreen (navigate to `/teams/${…}`); TuneWaveSheet (opens it); a computed address (link); a computed address (navigate)
 - **States:** default, loading, error, empty, playoff, wave-fresh, rest-day
 - **Data:** `useHomeScreenData()` returns `HomeData`

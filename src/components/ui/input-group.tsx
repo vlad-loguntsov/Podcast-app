@@ -13,10 +13,11 @@ const inputGroupVariants = cva(
       variant: {
         default: "",
         // Soft field, as Input variant soft (PasswordField; T-047).
-        soft: "h-12 rounded-xl border-transparent bg-fill-soft dark:bg-fill-soft",
+        soft: "h-12 rounded-xl border-transparent bg-fill-soft dark:bg-fill-soft compact:h-8 compact:rounded-md",
         // The one search field (D21, SearchField): opaque chrome fill, 12px
         // corners, no outline.
-        search: "h-11 rounded-lg border-0 bg-chrome dark:bg-chrome",
+        search:
+          "h-11 rounded-lg border-0 bg-chrome dark:bg-chrome compact:h-8 compact:rounded-md",
       },
     },
     defaultVariants: {

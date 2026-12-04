@@ -7,7 +7,10 @@ import {
 } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { useDarkFirst } from "@/flows/_shell/useDarkFirst";
-import type { useSignInScreenData } from "./useSignInScreenData";
+import {
+  isBlockedAccount,
+  type useSignInScreenData,
+} from "./useSignInScreenData";
 import { useGoBack } from "@/shared/hooks/useGoBack";
 
 type Data = ReturnType<typeof useSignInScreenData>;
@@ -18,7 +21,7 @@ const EMAIL_PATTERN = /^\S+@\S+\.\S+$/u;
 
 /**
  * Sign in (E1-7…E1-10): email and password with a simulated submit that
- * lands on Home.
+ * lands on Home. A blocked account lands on Your account is blocked.
  */
 export function useSignInScreen(data: Data) {
   useDarkFirst();
@@ -52,7 +55,10 @@ export function useSignInScreen(data: Data) {
     if (!canSubmit) return;
     update({ status: "submitting", wrongPassword: false });
     timer.current = window.setTimeout(
-      () => void navigate({ to: "/home" }),
+      () =>
+        void navigate({
+          to: isBlockedAccount(local.email) ? "/account-blocked" : "/home",
+        }),
       SUBMIT_DELAY,
     );
   };

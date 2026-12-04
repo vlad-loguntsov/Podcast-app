@@ -56,7 +56,7 @@ function AlertDialogContent({
         data-slot="alert-dialog-content"
         data-size={size}
         className={cn(
-          "group/alert-dialog-content fixed top-1/2 left-1/2 z-50 grid w-[calc(100%-3rem)] -translate-x-1/2 -translate-y-1/2 gap-5 rounded-[28px] bg-popover p-5 text-popover-foreground shadow-2xl duration-200 outline-none data-[size=default]:max-w-[340px] data-[size=sm]:max-w-[340px] data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95",
+          "group/alert-dialog-content fixed top-1/2 left-1/2 z-50 grid w-[calc(100%-3rem)] -translate-x-1/2 -translate-y-1/2 gap-5 rounded-[28px] bg-popover p-5 text-popover-foreground shadow-2xl duration-200 outline-none data-[size=default]:max-w-[340px] data-[size=sm]:max-w-[340px] compact:rounded-xl compact:data-[size=default]:max-w-[420px] data-open:animate-in data-open:fade-in-0 data-open:zoom-in-95 data-closed:animate-out data-closed:fade-out-0 data-closed:zoom-out-95",
           className,
         )}
         {...props}
@@ -86,7 +86,7 @@ function AlertDialogFooter({
     <div
       data-slot="alert-dialog-footer"
       className={cn(
-        "flex flex-col-reverse gap-1 *:data-[variant]:h-12 *:data-[variant]:w-full *:data-[variant]:rounded-full *:data-[variant]:active:scale-[.97] *:data-[variant=ghost]:text-muted-foreground group-data-[size=sm]/alert-dialog-content:grid group-data-[size=sm]/alert-dialog-content:grid-cols-2",
+        "flex flex-col-reverse gap-1 *:data-[variant]:h-12 *:data-[variant]:w-full *:data-[variant]:rounded-full *:data-[variant]:active:scale-[.97] *:data-[variant=ghost]:text-muted-foreground compact:flex-row compact:justify-end compact:*:data-[variant]:h-8 compact:*:data-[variant]:w-auto compact:*:data-[variant]:px-3.5 group-data-[size=sm]/alert-dialog-content:grid group-data-[size=sm]/alert-dialog-content:grid-cols-2",
         className,
       )}
       {...props}

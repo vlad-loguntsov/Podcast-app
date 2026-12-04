@@ -2,7 +2,7 @@ import { WarningCircleIcon } from "@phosphor-icons/react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 
 /**
- * Error banner of the auth forms: a soft destructive fill, no outline, so
+ * Error banner of a form (auth, admin sign-in): a soft destructive fill, no outline, so
  * it reads as a message and not as another field.
  */
 export function FormAlert({

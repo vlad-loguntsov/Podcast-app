@@ -5,7 +5,7 @@ import { createElement, type ReactElement } from "react";
 import { ClockIcon, GearIcon, HeartIcon } from "@phosphor-icons/react";
 import { AuthTopBar } from "@/flows/auth/AuthTopBar";
 import { CheckInboxPanel } from "@/flows/auth/CheckInboxPanel";
-import { FormAlert } from "@/flows/auth/FormAlert";
+import { FormAlert } from "@/shared/ui/FormAlert";
 import { BrowseSkeleton } from "@/flows/browse/BrowseSkeleton";
 import { CityChips } from "@/flows/browse/CityChips";
 import { FeaturedBanner } from "@/flows/browse/FeaturedBanner";

@@ -2,7 +2,7 @@ import { EnvelopeSimpleIcon } from "@phosphor-icons/react";
 import { Button } from "@/components/ui/button";
 import { Spinner } from "@/components/ui/spinner";
 import { Heading, Text } from "@/shared/ui/typography";
-import { FormAlert } from "./FormAlert";
+import { FormAlert } from "@/shared/ui/FormAlert";
 
 /**
  * "Check your inbox" block, shared by Verify email and the sent step of

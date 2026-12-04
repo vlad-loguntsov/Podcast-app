@@ -40,7 +40,7 @@ const toggleVariants = cva(
         variant: "chip",
         size: "default",
         class:
-          "h-8 shrink-0 gap-1.5 px-3.5 has-data-[slot=avatar]:pl-[5px] has-data-[slot=entity-thumb]:pl-[5px] has-data-[icon=inline-start]:pl-2.5 has-data-[icon=inline-end]:pr-2.5",
+          "h-8 shrink-0 gap-1.5 px-3.5 compact:h-7 compact:px-3 has-data-[slot=avatar]:pl-[5px] has-data-[slot=entity-thumb]:pl-[5px] has-data-[icon=inline-start]:pl-2.5 has-data-[icon=inline-end]:pr-2.5",
       },
       {
         variant: "glass-dark",

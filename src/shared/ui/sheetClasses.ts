@@ -71,7 +71,8 @@ export const sheetDecisionHeaderClass = "gap-1";
 /** The object a decision is about, 64px, above the title: the crest, cover or
  *  photo of the page the sheet came from (D10: round for teams, hosts and
  *  people; shows add sheetObjectSquareClass). Holds the badge. */
-export const sheetObjectClass = "relative mb-3 size-16 shrink-0 self-start";
+export const sheetObjectClass =
+  "relative mb-3 size-16 shrink-0 self-start compact:size-10";
 
 /** The object's image (an Avatar root): round by default. */
 export const sheetObjectImageClass = "size-16 after:hidden";
@@ -87,7 +88,7 @@ export const sheetObjectBadgeClass =
 
 /** The same badge for a destructive decision (unfollow, delete). */
 export const sheetObjectBadgeDestructiveClass =
-  "absolute -right-1 -bottom-1 grid size-7 place-items-center rounded-full bg-destructive text-destructive-foreground ring-4 ring-popover [&_svg]:size-3.5";
+  "absolute -right-1 -bottom-1 grid size-7 place-items-center rounded-full bg-destructive text-destructive-foreground ring-4 ring-popover compact:size-4 compact:ring-2 [&_svg]:size-3.5 compact:[&_svg]:size-2.5";
 
 /** What a decision changes, one line each, on one soft card: concrete, never
  *  a vague "it will be removed". */

@@ -10,7 +10,7 @@ const inputVariants = cva(
         default: "",
         // Soft field (auth forms, sheets; T-047): 48px, 17px corners, the
         // soft fill and no outline until focus or an error.
-        soft: "h-12 rounded-xl border-transparent bg-fill-soft px-4 dark:bg-fill-soft",
+        soft: "h-12 rounded-xl border-transparent bg-fill-soft px-4 dark:bg-fill-soft compact:h-8 compact:rounded-md compact:px-2.5",
       },
     },
     defaultVariants: {

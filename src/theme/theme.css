@@ -568,6 +568,40 @@
   }
 }
 
+/* ── Compact density (admin panel) ──
+ * The fan app is sized for a thumb. A page marked data-admin, on a window
+ * from 1024px, is sized for a mouse: the same text styles one step smaller,
+ * and the kit's large controls at 32px through the compact: variant. Below
+ * 1024px (tablet, phone) the panel keeps the touch sizes. */
+@custom-variant compact {
+  @media (min-width: 64rem) {
+    &:is(html:has([data-admin]) *) {
+      @slot;
+    }
+  }
+}
+@media (min-width: 64rem) {
+  html:has([data-admin]) {
+    --text-2xl: 1.25rem; /* 20 / 28  page title */
+    --text-2xl--line-height: 1.75rem;
+    --text-lg: 1rem; /* 16 / 24  open object, dialog title */
+    --text-lg--line-height: 1.5rem;
+    --text-base: 0.8125rem; /* 13 / 20  section heading */
+    --text-base--line-height: 1.25rem;
+    --text-sm: 0.8125rem; /* 13 / 20  body, controls */
+    --text-sm--line-height: 1.25rem;
+    --text-xs: 0.75rem; /* 12 / 16  labels, badges */
+    --text-xs--line-height: 1rem;
+    --text-row-title: 0.8125rem; /* 13 / 20 medium */
+    --text-row-title--font-weight: 500;
+    --text-meta: 0.75rem; /* 12 / 16 */
+    --text-meta--line-height: 1rem;
+    --text-monogram: 0.6875rem; /* 11 / 16 in a 28px avatar */
+    --text-monogram--line-height: 1rem;
+    --text-monogram--letter-spacing: 0;
+  }
+}
+
 /* ── Text emphasis (D25) as utilities ──
  * The four levels as tone-* utilities, for the named text styles above. They
  * are not named text-* on purpose: the class merge reads every unknown text-*
