@@ -1,7 +1,7 @@
 // Keeps the demo's code and pictures on the device, so it opens at once the
 // next time: it starts working on the second visit. Video and audio always come from the network. A new build gets a
 // new version and replaces everything kept before.
-const VERSION = "podcast-demo-abf4b15822e9";
+const VERSION = "podcast-demo-f8fb7c673c49";
 const HOME = new URL("./", self.location).href;
 const KEEP =
   /\/(assets|media|brand)\/.+\.(js|css|woff2|webp|png|jpg|svg)$|\/favicon\.svg$/;
@@ -56,6 +56,8 @@ async function file(request) {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET" || !request.url.startsWith(HOME)) return;
+  // Storybook has a folder of its own on the site; it is not part of the app.
+  if (request.url.startsWith(HOME + "storybook/")) return;
   if (request.mode === "navigate") event.respondWith(page());
   else if (KEEP.test(new URL(request.url).pathname))
     event.respondWith(file(request));

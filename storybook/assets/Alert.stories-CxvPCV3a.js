@@ -1,0 +1,9 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{i as r,n as i,r as a,t as o}from"./alert-Dlka7C55.js";import{n as s,r as c,t as l}from"./CatalogFrame-kmT6HEzd.js";var u=t({Dark:()=>h,Light:()=>m,__namedExportsOrder:()=>g,default:()=>p});function d(){return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(s,{label:`Informational message`,children:(0,f.jsxs)(o,{children:[(0,f.jsx)(a,{children:`Review scheduled`}),(0,f.jsx)(i,{children:`Your account review is due Friday at 10:00.`})]})}),(0,f.jsx)(s,{label:`Error state`,children:(0,f.jsxs)(o,{variant:`destructive`,children:[(0,f.jsx)(a,{children:`Payment declined`}),(0,f.jsx)(i,{children:`Check the billing details before trying again.`})]})}),(0,f.jsx)(s,{label:`Project soft-destructive (T-047): form error banner`,children:(0,f.jsxs)(o,{variant:`soft-destructive`,children:[(0,f.jsx)(a,{children:`Couldn't sign in`}),(0,f.jsx)(i,{children:`Check your connection and try again.`})]})})]})}var f,p,m,h,g;function _(){return(_=e((()=>{c(),r(),f=n(),p={id:`catalog-shadcn-alert`,title:`Components/shadcn/Components/Alert`,parameters:{catalog:{component:`Alert`}}},m={render:()=>(0,f.jsx)(l,{mode:`light`,name:`Alert`,children:(0,f.jsx)(d,{})})},h={render:()=>(0,f.jsx)(l,{mode:`dark`,name:`Alert`,children:(0,f.jsx)(d,{})})},g=[`Light`,`Dark`],m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="light" name="Alert">
+      <Examples />
+    </CatalogFrame>
+}`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="dark" name="Alert">
+      <Examples />
+    </CatalogFrame>
+}`,...h.parameters?.docs?.source}}}})))()}export{_ as n,u as t};

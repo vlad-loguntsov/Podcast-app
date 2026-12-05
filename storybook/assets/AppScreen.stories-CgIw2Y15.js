@@ -1,0 +1,11 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./react-DlPsW1c0.js";import{t as r}from"./jsx-runtime-MKhVqBIO.js";import{F as i,M as a,P as o,S as s,g as c,o as l,x as u}from"./catalog-DvcrCtue.js";import{n as d,t as f}from"./StreakChip-DzqFQBhl.js";import{n as p,t as m}from"./NewsRow-caTKJGlb.js";import{i as h,r as g}from"./sonner-BsUemUBg.js";import{n as _,t as v}from"./storyFrame-ZOgQAPjx.js";import{n as y,t as b}from"./AppScreen-BnueDhma.js";import{n as x,t as S}from"./MiniPlayer-Kdt3MVvx.js";import{n as C,t as w}from"./ScreenHeader-CRhzY860.js";import{n as T,t as E}from"./EpisodeRow-BOTWqn41.js";import{n as D,t as O}from"./SectionHeader-Qwb6_SI1.js";import{n as k,t as A}from"./NewsCard-CAs1K0bq.js";var j=t({TabBarOnly:()=>B,WithMiniPlayer:()=>z,__namedExportsOrder:()=>V,default:()=>R});function M({withMiniPlayer:e}){let[t,n]=(0,N.useState)(!0),r=()=>n(e=>!e),i=()=>h(`Added to queue`);return(0,P.jsxs)(b,{tab:`library`,miniPlayer:e?(0,P.jsx)(S,{episode:I,playing:t,progress:35,onToggle:r}):void 0,children:[(0,P.jsx)(w,{title:`Library`,sticky:!0,right:(0,P.jsx)(f,{days:12,onClick:i})}),(0,P.jsxs)(`div`,{className:`flex flex-col gap-2 px-4`,children:[(0,P.jsx)(O,{title:`Today`,large:!0}),(0,P.jsx)(A,{...L(`n01`)}),(0,P.jsx)(E,{...F(`e01`),onMore:i}),(0,P.jsx)(m,{...L(`n02`)}),(0,P.jsx)(E,{...F(`e02`),onMore:i}),(0,P.jsx)(E,{...F(`e03`),onMore:i}),(0,P.jsx)(A,{...L(`n03`)}),(0,P.jsx)(E,{...F(`e05`),onMore:i}),(0,P.jsx)(E,{...F(`e07`),onMore:i})]})]})}var N,P,F,I,L,R,z,B,V;function H(){return(H=e((()=>{N=n(),g(),y(),T(),x(),k(),p(),C(),D(),d(),c(),v(),P=r(),F=e=>a(l(e)),I=o(l(s.episodeId)),L=e=>i(u(e)),R={title:`Project/AppScreen`,component:b,decorators:[_],parameters:{layout:`fullscreen`}},z={args:{children:null},render:()=>(0,P.jsx)(M,{withMiniPlayer:!0})},B={args:{children:null},render:()=>(0,P.jsx)(M,{withMiniPlayer:!1})},V=[`WithMiniPlayer`,`TabBarOnly`],z.parameters={...z.parameters,docs:{...z.parameters?.docs,source:{originalSource:`{
+  args: {
+    children: null
+  },
+  render: () => <Demo withMiniPlayer />
+}`,...z.parameters?.docs?.source}}},B.parameters={...B.parameters,docs:{...B.parameters?.docs,source:{originalSource:`{
+  args: {
+    children: null
+  },
+  render: () => <Demo withMiniPlayer={false} />
+}`,...B.parameters?.docs?.source}}}})))()}export{H as n,j as t};

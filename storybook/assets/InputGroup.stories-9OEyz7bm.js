@@ -1,0 +1,9 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{a as r,i,n as a,o,r as s,t as c}from"./input-group-GysAivwq.js";import{n as l,r as u,t as d}from"./CatalogFrame-kmT6HEzd.js";var f=t({Dark:()=>_,Light:()=>g,__namedExportsOrder:()=>v,default:()=>h});function p(){return(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)(l,{label:`Prefix and action`,children:(0,m.jsxs)(c,{children:[(0,m.jsx)(a,{children:(0,m.jsx)(r,{children:`https://`})}),(0,m.jsx)(i,{placeholder:`northwind.example`}),(0,m.jsx)(a,{align:`inline-end`,children:(0,m.jsx)(s,{children:`Check`})})]})}),(0,m.jsxs)(l,{label:`Invalid and disabled`,children:[(0,m.jsx)(c,{children:(0,m.jsx)(i,{"aria-invalid":`true`,placeholder:`Invalid website`})}),(0,m.jsx)(c,{children:(0,m.jsx)(i,{disabled:!0,value:`Archived website`})})]}),(0,m.jsxs)(l,{label:`Project soft and search (T-047, D21)`,children:[(0,m.jsx)(c,{variant:`soft`,children:(0,m.jsx)(i,{type:`password`,placeholder:`Password`,className:`px-4`})}),(0,m.jsx)(c,{variant:`search`,children:(0,m.jsx)(i,{placeholder:`Search teams, shows, hosts`})})]})]})}var m,h,g,_,v;function y(){return(y=e((()=>{u(),o(),m=n(),h={id:`catalog-shadcn-inputgroup`,title:`Components/shadcn/Components/InputGroup`,parameters:{catalog:{component:`InputGroup`}}},g={render:()=>(0,m.jsx)(d,{mode:`light`,name:`InputGroup`,children:(0,m.jsx)(p,{})})},_={render:()=>(0,m.jsx)(d,{mode:`dark`,name:`InputGroup`,children:(0,m.jsx)(p,{})})},v=[`Light`,`Dark`],g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="light" name="InputGroup">
+      <Examples />
+    </CatalogFrame>
+}`,...g.parameters?.docs?.source}}},_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="dark" name="InputGroup">
+      <Examples />
+    </CatalogFrame>
+}`,..._.parameters?.docs?.source}}}})))()}export{y as n,f as t};

@@ -1,0 +1,9 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{n as r,t as i}from"./input-DQYhHNfW.js";import{n as a,r as o,t as s}from"./CatalogFrame-kmT6HEzd.js";var c=t({Dark:()=>p,Light:()=>f,__namedExportsOrder:()=>m,default:()=>d});function l(){return(0,u.jsxs)(u.Fragment,{children:[(0,u.jsxs)(a,{label:`Default sizes and placeholders`,children:[(0,u.jsx)(i,{placeholder:`Search customers`}),(0,u.jsx)(i,{defaultValue:`Northwind Ltd`}),(0,u.jsx)(i,{type:`password`,placeholder:`Password`})]}),(0,u.jsxs)(a,{label:`Disabled and invalid`,children:[(0,u.jsx)(i,{disabled:!0,value:`Archived customer`}),(0,u.jsx)(i,{"aria-invalid":`true`,placeholder:`Company name is required`})]}),(0,u.jsxs)(a,{label:`Project soft (T-047): auth fields`,children:[(0,u.jsx)(i,{variant:`soft`,placeholder:`you@example.com`}),(0,u.jsx)(i,{variant:`soft`,"aria-invalid":`true`,defaultValue:`not-an-email`})]})]})}var u,d,f,p,m;function h(){return(h=e((()=>{o(),r(),u=n(),d={id:`catalog-shadcn-input`,title:`Components/shadcn/Components/Input`,parameters:{catalog:{component:`Input`}}},f={render:()=>(0,u.jsx)(s,{mode:`light`,name:`Input`,children:(0,u.jsx)(l,{})})},p={render:()=>(0,u.jsx)(s,{mode:`dark`,name:`Input`,children:(0,u.jsx)(l,{})})},m=[`Light`,`Dark`],f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="light" name="Input">
+      <Examples />
+    </CatalogFrame>
+}`,...f.parameters?.docs?.source}}},p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="dark" name="Input">
+      <Examples />
+    </CatalogFrame>
+}`,...p.parameters?.docs?.source}}}})))()}export{h as n,c as t};

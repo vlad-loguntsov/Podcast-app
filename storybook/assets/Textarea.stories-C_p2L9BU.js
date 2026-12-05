@@ -1,0 +1,9 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{n as r,t as i}from"./textarea-BBaUjQaj.js";import{n as a,r as o,t as s}from"./CatalogFrame-kmT6HEzd.js";var c=t({Dark:()=>p,Light:()=>f,__namedExportsOrder:()=>m,default:()=>d});function l(){return(0,u.jsxs)(u.Fragment,{children:[(0,u.jsxs)(a,{label:`Review notes`,children:[(0,u.jsx)(i,{placeholder:`Add notes for the review team`}),(0,u.jsx)(i,{defaultValue:`Please verify the billing address before approval.`})]}),(0,u.jsxs)(a,{label:`Disabled and invalid`,children:[(0,u.jsx)(i,{disabled:!0,value:`Archived review notes`}),(0,u.jsx)(i,{"aria-invalid":`true`,placeholder:`A review note is required`})]}),(0,u.jsx)(a,{label:`Soft`,children:(0,u.jsx)(i,{variant:`soft`,placeholder:`Why are you blocking this user?`})})]})}var u,d,f,p,m;function h(){return(h=e((()=>{o(),r(),u=n(),d={id:`catalog-shadcn-textarea`,title:`Components/shadcn/Components/Textarea`,parameters:{catalog:{component:`Textarea`}}},f={render:()=>(0,u.jsx)(s,{mode:`light`,name:`Textarea`,children:(0,u.jsx)(l,{})})},p={render:()=>(0,u.jsx)(s,{mode:`dark`,name:`Textarea`,children:(0,u.jsx)(l,{})})},m=[`Light`,`Dark`],f.parameters={...f.parameters,docs:{...f.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="light" name="Textarea">
+      <Examples />
+    </CatalogFrame>
+}`,...f.parameters?.docs?.source}}},p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{
+  render: () => <CatalogFrame mode="dark" name="Textarea">
+      <Examples />
+    </CatalogFrame>
+}`,...p.parameters?.docs?.source}}}})))()}export{h as n,c as t};

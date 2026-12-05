@@ -1,0 +1,9 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{t}from"./jsx-runtime-MKhVqBIO.js";import{n,r}from"./typography-BAMc8MQX.js";import{n as i,t as a}from"./MetaTime-DOMdbNxI.js";import{n as o,t as s}from"./TeamTag-CFrgqUCX.js";function c({tag:e,source:t,time:r,className:i}){return(0,l.jsxs)(n,{as:`div`,variant:`small`,"data-slot":`meta-line`,className:`flex items-center gap-1.5 text-subtle-foreground ${i??``}`,children:[e&&(0,l.jsx)(s,{...e}),(0,l.jsx)(`span`,{className:`min-w-0 truncate`,children:t}),r&&(0,l.jsx)(a,{className:`ml-auto shrink-0`,children:r})]})}var l;function u(){return(u=e((()=>{r(),o(),i(),l=t(),c.__docgenInfo={description:`Meta line (D7, D27): team tag · source · time, small text at the meta
+level (D25), 6px gaps, the source truncating and the time always at the
+right end. One component for episode, news and queue rows, news cards,
+the news page and the show hero, so the line looks the same everywhere.`,methods:[],displayName:`MetaLine`,props:{tag:{required:!1,tsType:{name:`signature`,type:`object`,raw:`{
+  name: string;
+  logo?: string;
+  icon?: Icon;
+  teamId?: string;
+}`,signature:{properties:[{key:`name`,value:{name:`string`,required:!0}},{key:`logo`,value:{name:`string`,required:!1}},{key:`icon`,value:{name:`Icon`,required:!1}},{key:`teamId`,value:{name:`string`,required:!1}}]}},description:`Team, league or topic tag at the start.`},source:{required:!0,tsType:{name:`ReactNode`},description:`The source: show name, "News", "News · 3 min read", queue context.`},time:{required:!1,tsType:{name:`string`},description:`Time at the right end ("24 min", "2 h ago").`},className:{required:!1,tsType:{name:`string`},description:`Layout only: margin, justify.`}}}})))()}export{u as n,c as t};

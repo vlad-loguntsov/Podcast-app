@@ -1,0 +1,5 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{n as r,r as i}from"./home-KUOOIh82.js";import{r as a,t as o}from"./storyFrame-ZOgQAPjx.js";import{n as s,t as c}from"./DeckSystemCard-ELhLxrr1.js";var l=t({ContinueListening:()=>m,FindMoreTeams:()=>h,__namedExportsOrder:()=>g,default:()=>p}),u,d,f,p,m,h,g;function _(){return(_=e((()=>{s(),i(),o(),u=n(),d=e=>(0,u.jsx)(`div`,{className:`relative mx-auto h-[344px] w-[262px] overflow-hidden rounded-xl bg-card`,children:(0,u.jsx)(e,{})}),f=r.default.deck.filter(e=>e.kind===`system`),p={title:`Project/DeckSystemCard`,component:c,decorators:[d,a],args:{card:f[0]}},m={},h={args:{card:f[1]}},g=[`ContinueListening`,`FindMoreTeams`],m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{}`,...m.parameters?.docs?.source}}},h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`{
+  args: {
+    card: system[1]
+  }
+}`,...h.parameters?.docs?.source}}}})))()}export{_ as n,l as t};

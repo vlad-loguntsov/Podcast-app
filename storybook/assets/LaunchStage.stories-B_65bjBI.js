@@ -1,0 +1,5 @@
+import{n as e,r as t}from"./rolldown-runtime-sJBDdmOt.js";import{t as n}from"./jsx-runtime-MKhVqBIO.js";import{n as r,t as i}from"./storyFrame-ZOgQAPjx.js";import{a,i as o,o as s,s as c}from"./launchMotion-Co7HuF68.js";var l=t({Default:()=>p,ReducedMotion:()=>m,__namedExportsOrder:()=>h,default:()=>f}),u,d,f,p,m,h;function g(){return(g=e((()=>{c(),o(),i(),u=n(),d=e=>(0,u.jsx)(`div`,{className:`relative mx-auto h-[844px] w-[390px] overflow-hidden bg-background`,children:(0,u.jsx)(e,{})}),f={title:`Project/LaunchStage (custom)`,component:s,decorators:[d,r],args:{appName:`Podcast App`,artwork:`/Podcast-app/brand/welcome.webp`,stageRef:e=>e?a(e,!1):void 0}},p={},m={args:{stageRef:e=>e?a(e,!0):void 0}},h=[`Default`,`ReducedMotion`],p.parameters={...p.parameters,docs:{...p.parameters?.docs,source:{originalSource:`{}`,...p.parameters?.docs?.source}}},m.parameters={...m.parameters,docs:{...m.parameters?.docs,source:{originalSource:`{
+  args: {
+    stageRef: stage => stage ? playLaunch(stage, true) : undefined
+  }
+}`,...m.parameters?.docs?.source}}}})))()}export{g as n,l as t};
